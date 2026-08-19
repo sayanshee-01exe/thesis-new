@@ -1,0 +1,103 @@
+{
+  "image": "bottles_5drinks.png",
+  "annotated_by": "manual visual inspection of the 1280x698 processed image",
+  "box_coordinate_space": "normalized 0-1 fractions of image width/height, [x1, y1, x2, y2], origin top-left",
+  "box_precision_note": "Boxes are hand-estimated to roughly +/- 2% of image side. Evaluate with a tolerant IoU threshold; they are not pixel-exact ground truth.",
+  "scene_note": "Five beverage bottles standing in a row on a wooden kitchen table, each with a printed white label carrying a product name, a price, and a composition list.",
+  "objects": [
+    {
+      "gt_id": "G1",
+      "name": ["bottle"],
+      "specific_type": [
+        "coca-cola bottle",
+        "coca cola bottle",
+        "cola bottle",
+        "soda bottle",
+        "soft drink bottle",
+        "glass soda bottle"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.202, 0.236, 0.297, 0.856],
+      "price": "$2.10",
+      "required_text": ["Coca-Cola"],
+      "note": "Dark cola in a contour glass bottle with a red Coca-Cola label."
+    },
+    {
+      "gt_id": "G2",
+      "name": ["bottle"],
+      "specific_type": [
+        "sprite bottle",
+        "lemon-lime soda bottle",
+        "soda bottle",
+        "soft drink bottle",
+        "glass soda bottle"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.348, 0.229, 0.422, 0.856],
+      "price": "$1.95",
+      "required_text": ["Sprite"],
+      "note": "Clear/green glass bottle with a green Sprite logo."
+    },
+    {
+      "gt_id": "G3",
+      "name": ["bottle"],
+      "specific_type": [
+        "evian bottle",
+        "water bottle",
+        "mineral water bottle",
+        "plastic water bottle"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.463, 0.255, 0.547, 0.856],
+      "price": "$2.39",
+      "required_text": ["Evian"],
+      "note": "Clear plastic bottle with a blue cap and the Evian mountain label."
+    },
+    {
+      "gt_id": "G4",
+      "name": ["bottle"],
+      "specific_type": [
+        "fanta bottle",
+        "fanta orange bottle",
+        "orange soda bottle",
+        "soda bottle",
+        "soft drink bottle"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.582, 0.226, 0.672, 0.856],
+      "price": "$2.05",
+      "required_text": ["Fanta"],
+      "note": "Bottle of orange liquid with a red cap."
+    },
+    {
+      "gt_id": "G5",
+      "name": ["bottle"],
+      "specific_type": [
+        "empty bottle",
+        "empty glass bottle",
+        "swing-top bottle",
+        "flip-top bottle",
+        "glass bottle"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.703, 0.222, 0.801, 0.859],
+      "price": "$0.00",
+      "required_text": ["EMPTY BOTTLE"],
+      "note": "Clear empty glass bottle with a wire swing-top closure and a paper tag."
+    }
+  ],
+  "optional_objects": [
+    {
+      "name": ["price tag", "label", "tag", "paper tag"],
+      "note": "The paper tag hanging from the empty bottle may be reported separately."
+    },
+    {
+      "name": ["plant", "potted plant", "houseplant", "flower pot"],
+      "note": "Blurred background plants on the windowsill."
+    },
+    {
+      "name": ["shelf", "bowl", "cup", "jar", "kettle", "chair", "table", "towel"],
+      "note": "Blurred background kitchen items."
+    }
+  ]
+}

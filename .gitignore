@@ -1,0 +1,78 @@
+# ============================================================
+# Model weights
+# ============================================================
+# Qwen2.5-VL-3B-Instruct is ~7 GB of safetensors downloaded from Hugging Face.
+# It is a redistributable upstream artifact, not thesis work: re-download it
+# rather than committing it. GitHub rejects any single file over 100 MB, and
+# the shards here are ~3.5 GB each.
+qwen2.5-vl-3b-instruct/
+
+# Any other locally downloaded checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# Hugging Face / torch caches
+.cache/
+hf_cache/
+transformers_cache/
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# ============================================================
+# Script scratch / atomic-write leftovers
+# ============================================================
+# qwen_detect_objects_to_csv.py writes ".<name>.csv.tmp" beside the target CSV
+# and os.replace()s it into position. A leftover means the process was killed
+# mid-write; it is never meaningful output.
+.*.csv.tmp
+*.tmp
+
+# Backups made before schema migrations
+*.bak
+*.bak[0-9]*
+*.bak7col
+
+# ============================================================
+# macOS
+# ============================================================
+.DS_Store
+.AppleDouble
+._*
+
+# ============================================================
+# Editors
+# ============================================================
+.vscode/
+.idea/
+*.swp
+
+# ============================================================
+# Optional -- uncomment to suit how you want the thesis tracked
+# ============================================================
+# The perception CSVs are thesis results and are tracked by default. They do
+# carry a full `raw_output` column, so they grow roughly 2-4 kB per image:
+# a 1,000-image run lands around 3 MB, which git handles fine. Uncomment if
+# you would rather keep results out of version control.
+# results/
+
+# The image dataset is tracked by default so annotations and images stay in
+# sync. Uncomment if your 1,000+ image set makes the repo too heavy; if so,
+# keep data/annotations/ tracked and ignore only the images.
+# data/images/

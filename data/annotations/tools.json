@@ -1,0 +1,77 @@
+{
+  "image": "tools.png",
+  "annotated_by": "manual visual inspection of the 1280x698 processed image",
+  "box_coordinate_space": "normalized 0-1 fractions of image width/height, [x1, y1, x2, y2], origin top-left",
+  "box_precision_note": "Boxes are hand-estimated to roughly +/- 2% of image side. Evaluate with a tolerant IoU threshold; they are not pixel-exact ground truth.",
+  "scene_note": "Four hand tools standing upright on a wooden table, each with a separate paper price tag lying on the table in front of it. The price-to-tool assignment below follows the left-to-right ordering of the tags.",
+  "objects": [
+    {
+      "gt_id": "G1",
+      "name": ["hammer"],
+      "specific_type": ["claw hammer"],
+      "specific_type_required": true,
+      "bounding_box": [0.143, 0.201, 0.291, 0.709],
+      "price": "$1.29",
+      "required_text": ["1.29"],
+      "note": "Steel claw head on a light wooden handle."
+    },
+    {
+      "gt_id": "G2",
+      "name": ["knife", "cutter"],
+      "specific_type": [
+        "utility knife",
+        "box cutter",
+        "snap-off knife",
+        "retractable utility knife",
+        "craft knife"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.366, 0.16, 0.475, 0.698],
+      "price": "$3.15",
+      "required_text": ["3.15"],
+      "note": "Yellow and green plastic-bodied snap-off utility knife with the blade extended."
+    },
+    {
+      "gt_id": "G3",
+      "name": ["snips", "shears", "scissors", "cutters"],
+      "specific_type": [
+        "tin snips",
+        "aviation snips",
+        "metal snips",
+        "metal shears",
+        "sheet metal shears"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.533, 0.112, 0.702, 0.831],
+      "price": "$6.89",
+      "required_text": ["6.89"],
+      "note": "Stainless snips with black handles and a bolted pivot. NOT pruning shears / garden shears: the straight sheet-metal blades and the compound bolted joint are the visual evidence."
+    },
+    {
+      "gt_id": "G4",
+      "name": ["knife", "scalpel"],
+      "specific_type": [
+        "precision knife",
+        "hobby knife",
+        "craft knife",
+        "x-acto knife",
+        "scalpel"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.781, 0.275, 0.819, 0.723],
+      "price": "$2.49",
+      "required_text": ["2.49"],
+      "note": "Thin knurled metal handle with a small angled pointed blade."
+    }
+  ],
+  "optional_objects": [
+    {
+      "name": ["price tag", "tag", "label", "paper tag", "card"],
+      "note": "The four paper price tags are physically separate objects and may legitimately be reported on their own, as long as each price is also associated with the correct tool."
+    },
+    {
+      "name": ["table", "wall", "surface"],
+      "note": "Background surfaces; reporting them is not counted as a hallucination but they are not required."
+    }
+  ]
+}

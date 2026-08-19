@@ -1,0 +1,188 @@
+{
+  "image": "bottles_5drinks.png",
+  "image_path": "/Users/shee_sayan/Documents/Thesis-with-new-approach-2/images/bottles_5drinks.png",
+  "original_image_size": [
+    2816,
+    1536
+  ],
+  "processed_image_size": [
+    1280,
+    698
+  ],
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "device": "mps",
+  "inference_time_seconds": 118.25,
+  "scene_summary": "A variety of beverage bottles and a glass bottle are displayed on a wooden table in a rustic kitchen setting.",
+  "objects": [
+    {
+      "object_id": "O1",
+      "name": "bottle",
+      "specific_type": "Coca-Cola bottle",
+      "bounding_box": [
+        254,
+        160,
+        381,
+        595
+      ],
+      "bounding_box_normalized": [
+        0.1988,
+        0.2299,
+        0.2976,
+        0.8527
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "price": "$2.10",
+        "brand": "Coca-Cola",
+        "visible_text": "Coca-Cola $2.10",
+        "color": "clear with red label",
+        "material": "glass",
+        "label_color": "red"
+      },
+      "description": "A clear glass Coca-Cola bottle with a red label and a price of $2.10."
+    },
+    {
+      "object_id": "O2",
+      "name": "bottle",
+      "specific_type": "Sprite bottle",
+      "bounding_box": [
+        414,
+        160,
+        535,
+        608
+      ],
+      "bounding_box_normalized": [
+        0.3238,
+        0.2299,
+        0.4179,
+        0.8705
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "price": "$1.95",
+        "brand": "Sprite",
+        "visible_text": "Sprite $1.95",
+        "color": "clear with green label",
+        "material": "glass",
+        "label_color": "green"
+      },
+      "description": "A clear glass Sprite bottle with a green label and a price of $1.95."
+    },
+    {
+      "object_id": "O3",
+      "name": "bottle",
+      "specific_type": "Evian mineral water bottle",
+      "bounding_box": [
+        582,
+        179,
+        701,
+        595
+      ],
+      "bounding_box_normalized": [
+        0.4548,
+        0.2567,
+        0.5476,
+        0.8527
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "price": "$3.39",
+        "brand": "Evian",
+        "visible_text": "Evian Mineral Water $3.39",
+        "color": "clear with blue label",
+        "material": "plastic",
+        "label_color": "blue"
+      },
+      "description": "A clear plastic Evian mineral water bottle with a blue label and a price of $3.39."
+    },
+    {
+      "object_id": "O4",
+      "name": "bottle",
+      "specific_type": "Fanta orange bottle",
+      "bounding_box": [
+        747,
+        160,
+        861,
+        595
+      ],
+      "bounding_box_normalized": [
+        0.5833,
+        0.2299,
+        0.6726,
+        0.8527
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "price": "$2.05",
+        "brand": "Fanta",
+        "visible_text": "Fanta Orange $2.05",
+        "color": "clear with orange label",
+        "material": "glass",
+        "label_color": "orange"
+      },
+      "description": "A clear glass Fanta orange bottle with an orange label and a price of $2.05."
+    },
+    {
+      "object_id": "O5",
+      "name": "bottle",
+      "specific_type": "Empty glass bottle",
+      "bounding_box": [
+        905,
+        160,
+        1027,
+        595
+      ],
+      "bounding_box_normalized": [
+        0.7071,
+        0.2299,
+        0.8024,
+        0.8527
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "price": "$0.00",
+        "visible_text": "Empty Bottle $0.00",
+        "color": "clear",
+        "material": "glass",
+        "label_color": "white"
+      },
+      "description": "An empty clear glass bottle with a white label and a price of $0.00."
+    }
+  ],
+  "raw_model_output": "```json\n{\n  \"scene_summary\": \"A variety of beverage bottles and a glass bottle are displayed on a wooden table in a rustic kitchen setting.\",\n  \"objects\": [\n    {\n      \"specific_type\": \"Coca-Cola bottle\",\n      \"general_category\": \"bottle\",\n      \"bbox_2d\": [167, 103, 250, 382],\n      \"visible_attributes\": {\n        \"price\": \"$2.10\",\n        \"brand\": \"Coca-Cola\",\n        \"visible_text\": \"Coca-Cola $2.10\",\n        \"color\": \"clear with red label\",\n        \"material\": \"glass\",\n        \"label_color\": \"red\"\n      },\n      \"description\": \"A clear glass Coca-Cola bottle with a red label and a price of $2.10.\"\n    },\n    {\n      \"specific_type\": \"Sprite bottle\",\n      \"general_category\": \"bottle\",\n      \"bbox_2d\": [272, 103, 351, 390],\n      \"visible_attributes\": {\n        \"price\": \"$1.95\",\n        \"brand\": \"Sprite\",\n        \"visible_text\": \"Sprite $1.95\",\n        \"color\": \"clear with green label\",\n        \"material\": \"glass\",\n        \"label_color\": \"green\"\n      },\n      \"description\": \"A clear glass Sprite bottle with a green label and a price of $1.95.\"\n    },\n    {\n      \"specific_type\": \"Evian mineral water bottle\",\n      \"general_category\": \"bottle\",\n      \"bbox_2d\": [382, 115, 460, 382],\n      \"visible_attributes\": {\n        \"price\": \"$3.39\",\n        \"brand\": \"Evian\",\n        \"visible_text\": \"Evian Mineral Water $3.39\",\n        \"color\": \"clear with blue label\",\n        \"material\": \"plastic\",\n        \"label_color\": \"blue\"\n      },\n      \"description\": \"A clear plastic Evian mineral water bottle with a blue label and a price of $3.39.\"\n    },\n    {\n      \"specific_type\": \"Fanta orange bottle\",\n      \"general_category\": \"bottle\",\n      \"bbox_2d\": [490, 103, 565, 382],\n      \"visible_attributes\": {\n        \"price\": \"$2.05\",\n        \"brand\": \"Fanta\",\n        \"visible_text\": \"Fanta Orange $2.05\",\n        \"color\": \"clear with orange label\",\n        \"material\": \"glass\",\n        \"label_color\": \"orange\"\n      },\n      \"description\": \"A clear glass Fanta orange bottle with an orange label and a price of $2.05.\"\n    },\n    {\n      \"specific_type\": \"Empty glass bottle\",\n      \"general_category\": \"bottle\",\n      \"bbox_2d\": [594, 103, 674, 382],\n      \"visible_attributes\": {\n        \"price\": \"$0.00\",\n        \"visible_text\": \"Empty Bottle $0.00\",\n        \"color\": \"clear\",\n        \"material\": \"glass\",\n        \"label_color\": \"white\"\n      },\n      \"description\": \"An empty clear glass bottle with a white label and a price of $0.00.\"\n      }\n  ]\n}\n```",
+  "perception_meta": {
+    "prompt_is_task_independent": true,
+    "dtype": "bfloat16",
+    "generation_attempts": 1,
+    "attempt_log": [
+      {
+        "attempt": 1,
+        "generated_tokens": 738,
+        "inference_time_seconds": 118.25,
+        "parsed_cleanly": true,
+        "degenerate": false,
+        "truncated": false,
+        "object_blocks": 5
+      }
+    ],
+    "total_inference_time_seconds": 118.25,
+    "perception_prompt": "You are a visual perception module. Inspect this image carefully and produce a complete object-level inventory of what is visible.\n\nYour job is observation only.\n\nFor every distinct meaningful foreground object in the image:\n- Identify the most specific object subtype that the image visually supports, and put it in \"specific_type\".\n- Identify the broad category that subtype belongs to, and put it in \"general_category\".\n- Localize the object with a bounding box in absolute pixel coordinates [x1, y1, x2, y2] of this image, where x1 < x2 and y1 < y2.\n- Read any visible label, brand, price, or printed text on that object, and record the text exactly as printed.\n- Attach each piece of visible text to the object it physically belongs to.\n- Record the directly observable attributes of that object.\n- Write a short factual description of its visible appearance.\n\nEvery object needs BOTH identity fields, and they are two different levels of the same identity.\n\nWrite \"specific_type\" first, as the most specific identity the image visually justifies. Then write \"general_category\" by taking that specific type and deleting its qualifying words, leaving one broad everyday category word:\n- specific_type \"office chair\" -> general_category \"chair\"\n- specific_type \"leather handbag\" -> general_category \"bag\"\n- specific_type \"running shoe\" -> general_category \"shoe\"\n- specific_type \"desk lamp\" -> general_category \"lamp\"\n- specific_type \"claw hammer\" -> general_category \"hammer\"\n\n\"general_category\" must always be one broad word, never a compound like \"office chair\". \"specific_type\" must always be narrower than \"general_category\", never broader: with general_category \"hammer\", a specific_type of \"claw hammer\" is right and \"hand tool\" or \"tool\" is wrong. If the image does not visually justify any narrower kind, leave \"specific_type\" as an empty string and still fill in \"general_category\".\n\nREADING TEXT IS MANDATORY. Look at every object, and at any tag, label, sticker, sign, or packaging attached to it or resting directly beside it. If you can see any text, number, price, brand, date, or ingredient list, you must transcribe it exactly as printed into that object's \"visible_attributes\". Never leave visible text unrecorded, and never attach one object's text to a different object. Put a price in a \"price\" key, a brand in a \"brand\" key, and the full transcription in a \"visible_text\" key.\n\nMost objects carry MORE THAN ONE block of text: a large brand or product name, and further smaller lines printed elsewhere on the same object. Transcribe all of them, not only the largest. Read the small print: dates, weights, volumes, counts, warnings, and any statement of what the object contains, wherever it sits on the object -- above the main label, below it, or off to one side. \"visible_text\" must contain every line you can read on that object, joined together in one string. Give a prominent secondary line its own key as well, for example a date line in an \"expiry_text\" key and a contents or ingredient line in an \"ingredient_text\" key. An object whose only transcribed text is its product name has been read incompletely.\n\n\"visible_attributes\" is a free-form dictionary describing that one object. Choose keys that fit that particular object, and use different keys for different kinds of object. Beyond any text you transcribed, record its visible colour and, where the image shows them, the materials and construction of its distinct parts. Possible keys include brand, label, visible_text, price, color, state, condition, material, handle_color, handle_material, head_material, blade, cap_state, package_state, ingredient_text, expiry_text. Whatever visible detail appears in the description must also appear as an attribute. Do not include a key whose value would be empty, unknown, or a filler phrase, and do not pad an entry with generic values such as \"round\" or \"medium\".\n\nRules:\n- List each distinct physical object separately, as its own entry.\n- Do not list the same physical object twice.\n- Do not list background, surfaces, walls, shadows, or reflections as objects.\n- Record only what is directly visible. Do not guess hidden or implied properties.\n- Omit any field you cannot support with visible evidence instead of inventing a value.\n- Do not answer any question or task.\n- Do not rank, compare, recommend, choose, or judge the objects.\n- Do not state what an object is used for, what can be done with it, or what it is suitable for.\n\nReturn ONLY valid JSON. Fill every entry as completely as the image allows, at the level of detail shown here:\n{\n  \"scene_summary\": \"short factual description of the scene\",\n  \"objects\": [\n    {\n      \"specific_type\": \"leather handbag\",\n      \"general_category\": \"bag\",\n      \"bbox_2d\": [x1, y1, x2, y2],\n      \"visible_attributes\": {\n        \"price\": \"$45.00\",\n        \"brand\": \"MILANO\",\n        \"visible_text\": \"MILANO $45.00\",\n        \"color\": \"tan\",\n        \"material\": \"leather\",\n        \"handle_color\": \"dark brown\"\n      },\n      \"description\": \"A tan leather handbag with dark brown handles and a MILANO label.\"\n    },\n    {\n      \"specific_type\": \"office chair\",\n      \"general_category\": \"chair\",\n      \"bbox_2d\": [x1, y1, x2, y2],\n      \"visible_attributes\": {\n        \"color\": \"black\",\n        \"material\": \"mesh back, padded fabric seat\",\n        \"base\": \"five-spoke chrome base on castors\"\n      },\n      \"description\": \"A black office chair with a mesh back and a chrome castor base.\"\n    }\n  ]\n}\n\nThose two entries show the required level of detail, not the contents of this image. Describe only the objects actually present in this image, with attribute keys chosen to fit them.\n\nDo not use markdown fences. Do not add commentary before or after the JSON.",
+    "parse_status": "ok",
+    "object_count": 5,
+    "objects_with_bounding_box": 5,
+    "generated_tokens": 738,
+    "hit_token_limit": false,
+    "max_new_tokens": 2048,
+    "model_input_size": [
+      840,
+      448
+    ],
+    "bounding_box_coordinate_space": "absolute pixels in the processed-image space given by 'processed_image_size' (origin top-left, [x1, y1, x2, y2]); 'bounding_box_normalized' holds the same box as 0-1 fractions of image width/height",
+    "min_pixels": 100352,
+    "max_pixels": 401408,
+    "max_image_side": 1280,
+    "peak_process_rss_gb": 0.868,
+    "peak_mps_driver_memory_gb": 16.593,
+    "warnings": []
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "image": "closest_tool_tight_screw.png",
+  "image_path": "/Users/shee_sayan/Documents/Thesis-with-new-approach-2/images/closest_tool_tight_screw.png",
+  "original_image_size": [
+    2816,
+    1536
+  ],
+  "processed_image_size": [
+    1280,
+    698
+  ],
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "device": "mps",
+  "inference_time_seconds": 375.0,
+  "scene_summary": "A workshop scene with various tools and a wooden block.",
+  "objects": [
+    {
+      "object_id": "O1",
+      "name": "block",
+      "specific_type": "wooden block",
+      "bounding_box": [
+        107,
+        308,
+        715,
+        597
+      ],
+      "bounding_box_normalized": [
+        0.0833,
+        0.442,
+        0.5583,
+        0.8549
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "light brown",
+        "material": "wood",
+        "shape": "rectangular"
+      },
+      "description": "A light brown wooden block with a nail driven into it."
+    },
+    {
+      "object_id": "O2",
+      "name": "hammer",
+      "specific_type": "",
+      "bounding_box": [
+        678,
+        393,
+        1091,
+        576
+      ],
+      "bounding_box_normalized": [
+        0.5298,
+        0.5625,
+        0.8524,
+        0.8259
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "brown",
+        "material": "wooden",
+        "head_material": "metal",
+        "handle_material": "wood"
+      },
+      "description": "A brown-handled hammer with a metal head."
+    },
+    {
+      "object_id": "O3",
+      "name": "screwdriver",
+      "specific_type": "",
+      "bounding_box": [
+        867,
+        333,
+        1190,
+        405
+      ],
+      "bounding_box_normalized": [
+        0.6774,
+        0.4777,
+        0.9298,
+        0.5804
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "blue",
+        "material": "plastic",
+        "handle_material": "rubber"
+      },
+      "description": "A blue-handled screwdriver with a rubber grip."
+    },
+    {
+      "object_id": "O4",
+      "name": "wrench",
+      "specific_type": "",
+      "bounding_box": [
+        251,
+        0,
+        320,
+        160
+      ],
+      "bounding_box_normalized": [
+        0.1964,
+        0.0,
+        0.25,
+        0.2299
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "white",
+        "material": "metal",
+        "handle_material": "rubber"
+      },
+      "description": "A white-handled wrench with a rubber grip."
+    },
+    {
+      "object_id": "O5",
+      "name": "pliers",
+      "specific_type": "",
+      "bounding_box": [
+        445,
+        0,
+        524,
+        167
+      ],
+      "bounding_box_normalized": [
+        0.3476,
+        0.0,
+        0.4095,
+        0.2388
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "black",
+        "material": "metal",
+        "handle_material": "rubber"
+      },
+      "description": "A pair of black-handled pliers with a rubber grip."
+    },
+    {
+      "object_id": "O6",
+      "name": "screw",
+      "specific_type": "",
+      "bounding_box": [
+        437,
+        315,
+        459,
+        385
+      ],
+      "bounding_box_normalized": [
+        0.3417,
+        0.4509,
+        0.3583,
+        0.5513
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "silver",
+        "material": "metal"
+      },
+      "description": "A silver-colored screw."
+    },
+    {
+      "object_id": "O7",
+      "name": "jar",
+      "specific_type": "",
+      "bounding_box": [
+        91,
+        287,
+        184,
+        385
+      ],
+      "bounding_box_normalized": [
+        0.0714,
+        0.4107,
+        0.144,
+        0.5513
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "clear",
+        "material": "glass"
+      },
+      "description": "A clear glass jar with a metal lid."
+    },
+    {
+      "object_id": "O8",
+      "name": "jar",
+      "specific_type": "",
+      "bounding_box": [
+        0,
+        310,
+        81,
+        410
+      ],
+      "bounding_box_normalized": [
+        0.0,
+        0.4442,
+        0.0631,
+        0.5871
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "clear",
+        "material": "glass"
+      },
+      "description": "A clear glass jar with a metal lid."
+    },
+    {
+      "object_id": "O9",
+      "name": "clamps",
+      "specific_type": "",
+      "bounding_box": [
+        1166,
+        393,
+        1278,
+        696
+      ],
+      "bounding_box_normalized": [
+        0.9107,
+        0.5625,
+        0.9988,
+        0.9978
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "blue",
+        "material": "metal"
+      },
+      "description": "A blue clamp with a metal handle."
+    },
+    {
+      "object_id": "O10",
+      "name": "screw",
+      "specific_type": "",
+      "bounding_box": [
+        343,
+        209,
+        396,
+        299
+      ],
+      "bounding_box_normalized": [
+        0.2679,
+        0.2991,
+        0.3095,
+        0.4286
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "silver",
+        "material": "metal"
+      },
+      "description": "A silver-colored screw."
+    },
+    {
+      "object_id": "O11",
+      "name": "screw",
+      "specific_type": "",
+      "bounding_box": [
+        343,
+        209,
+        396,
+        299
+      ],
+      "bounding_box_normalized": [
+        0.2679,
+        0.2991,
+        0.3095,
+        0.4286
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "silver",
+        "material": "metal"
+      },
+      "description": "A silver-colored screw."
+    },
+    {
+      "object_id": "O12",
+      "name": "screw",
+      "specific_type": "",
+      "bounding_box": [
+        343,
+        209,
+        396,
+        299
+      ],
+      "bounding_box_normalized": [
+        0.2679,
+        0.2991,
+        0.3095,
+        0.4286
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "silver",
+        "material": "metal"
+      },
+      "description": "A silver-colored screw."
+    },
+    {
+      "object_id": "O13",
+      "name": "screw",
+      "specific_type": "",
+      "bounding_box": [
+        343,
+        209,
+        396,
+        299
+      ],
+      "bounding_box_normalized": [
+        0.2679,
+        0.2991,
+        0.3095,
+        0.4286
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "silver",
+        "material": "metal"
+      },
+      "description": "A silver-colored screw."
+    },
+    {
+      "object_id": "O14",
+      "name": "screw",
+      "specific_type": "",
+      "bounding_box": [
+        343,
+        209,
+        396,
+        299
+      ],
+      "bounding_box_normalized": [
+        0.2679,
+        0.2991,
+        0.3095,
+        0.4286
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "silver",
+        "material": "metal"
+      },
+      "description": "A silver-colored screw."
+    },
+    {
+      "object_id": "O15",
+      "name": "screw",
+      "specific_type": "",
+      "bounding_box": [
+        343,
+        209,
+        396,
+        299
+      ],
+      "bounding_box_normalized": [
+        0.2679,
+        0.2991,
+        0.3095,
+        0.4286
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "silver",
+        "material": "metal"
+      },
+      "description": "A silver-colored screw."
+    },
+    {
+      "object_id": "O16",
+      "name": "screw",
+      "specific_type": "",
+      "bounding_box": [
+        343,
+        209,
+        396,
+        299
+      ],
+      "bounding_box_normalized": [
+        0.2679,
+        0.2991,
+        0.3095,
+        0.4286
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "silver",
+        "material": "metal"
+      },
+      "description": "A silver-colored screw."
+    },
+    {
+      "object_id": "O17",
+      "name": "screw",
+      "specific_type": "",
+      "bounding_box": [
+        343,
+        209,
+        396,
+        299
+      ],
+      "bounding_box_normalized": [
+        0.2679,
+        0.2991,
+        0.3095,
+        0.4286
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "silver",
+        "material": "metal"
+      },
+      "description": "A silver-colored screw."
+    }
+  ],
+  "raw_model_output": "```json\n{\n  \"scene_summary\": \"A workshop scene with various tools and a wooden block.\",\n  \"objects\": [\n    {\n      \"specific_type\": \"wooden block\",\n      \"general_category\": \"block\",\n      \"bbox_2d\": [70, 198, 469, 383],\n      \"visible_attributes\": {\n        \"color\": \"light brown\",\n        \"material\": \"wood\",\n        \"shape\": \"rectangular\"\n      },\n      \"description\": \"A light brown wooden block with a nail driven into it.\"\n    },\n    {\n      \"specific_type\": \"hammer\",\n      \"general_category\": \"hammer\",\n      \"bbox_2d\": [445, 252, 716, 370],\n      \"visible_attributes\": {\n        \"color\": \"brown\",\n        \"material\": \"wooden\",\n        \"head_material\": \"metal\",\n        \"handle_material\": \"wood\"\n      },\n      \"description\": \"A brown-handled hammer with a metal head.\"\n    },\n    {\n      \"specific_type\": \"screwdriver\",\n      \"general_category\": \"screwdriver\",\n      \"bbox_2d\": [569, 214, 781, 260],\n      \"visible_attributes\": {\n        \"color\": \"blue\",\n        \"material\": \"plastic\",\n        \"handle_material\": \"rubber\"\n      },\n      \"description\": \"A blue-handled screwdriver with a rubber grip.\"\n    },\n    {\n      \"specific_type\": \"wrench\",\n      \"general_category\": \"wrench\",\n      \"bbox_2d\": [165, 0, 210, 103],\n      \"visible_attributes\": {\n        \"color\": \"white\",\n        \"material\": \"metal\",\n        \"handle_material\": \"rubber\"\n      },\n      \"description\": \"A white-handled wrench with a rubber grip.\"\n    },\n    {\n      \"specific_type\": \"pliers\",\n      \"general_category\": \"pliers\",\n      \"bbox_2d\": [292, 0, 344, 107],\n      \"visible_attributes\": {\n        \"color\": \"black\",\n        \"material\": \"metal\",\n        \"handle_material\": \"rubber\"\n      },\n      \"description\": \"A pair of black-handled pliers with a rubber grip.\"\n    },\n    {\n      \"specific_type\": \"screw\",\n      \"general_category\": \"screw\",\n      \"bbox_2d\": [287, 202, 301, 247],\n      \"visible_attributes\": {\n        \"color\": \"silver\",\n        \"material\": \"metal\"\n      },\n      \"description\": \"A silver-colored screw.\"\n    },\n    {\n      \"specific_type\": \"jar\",\n      \"general_category\": \"jar\",\n      \"bbox_2d\": [60, 184, 121, 247],\n      \"visible_attributes\": {\n        \"color\": \"clear\",\n        \"material\": \"glass\"\n      },\n      \"description\": \"A clear glass jar with a metal lid.\"\n    },\n    {\n      \"specific_type\": \"jar\",\n      \"general_category\": \"jar\",\n      \"bbox_2d\": [0, 199, 53, 263],\n      \"visible_attributes\": {\n        \"color\": \"clear\",\n        \"material\": \"glass\"\n      },\n      \"description\": \"A clear glass jar with a metal lid.\"\n    },\n    {\n      \"specific_type\": \"clamps\",\n      \"general_category\": \"clamps\",\n      \"bbox_2d\": [765, 252, 839, 447],\n      \"visible_attributes\": {\n        \"color\": \"blue\",\n        \"material\": \"metal\"\n      },\n      \"description\": \"A blue clamp with a metal handle.\"\n    },\n    {\n      \"specific_type\": \"screw\",\n      \"general_category\": \"screw\",\n      \"bbox_2d\": [225, 134, 260, 192],\n      \"visible_attributes\": {\n        \"color\": \"silver\",\n        \"material\": \"metal\"\n      },\n      \"description\": \"A silver-colored screw.\"\n    },\n    {\n      \"specific_type\": \"screw\",\n      \"general_category\": \"screw\",\n      \"bbox_2d\": [225, 134, 260, 192],\n      \"visible_attributes\": {\n        \"color\": \"silver\",\n        \"material\": \"metal\"\n      },\n      \"description\": \"A silver-colored screw.\"\n    },\n    {\n      \"specific_type\": \"screw\",\n      \"general_category\": \"screw\",\n      \"bbox_2d\": [225, 134, 260, 192],\n      \"visible_attributes\": {\n        \"color\": \"silver\",\n        \"material\": \"metal\"\n      },\n      \"description\": \"A silver-colored screw.\"\n    },\n    {\n      \"specific_type\": \"screw\",\n      \"general_category\": \"screw\",\n      \"bbox_2d\": [225, 134, 260, 192],\n      \"visible_attributes\": {\n        \"color\": \"silver\",\n        \"material\": \"metal\"\n      },\n      \"description\": \"A silver-colored screw.\"\n    },\n    {\n      \"specific_type\": \"screw\",\n      \"general_category\": \"screw\",\n      \"bbox_2d\": [225, 134, 260, 192],\n      \"visible_attributes\": {\n        \"color\": \"silver\",\n        \"material\": \"metal\"\n      },\n      \"description\": \"A silver-colored screw.\"\n    },\n    {\n      \"specific_type\": \"screw\",\n      \"general_category\": \"screw\",\n      \"bbox_2d\": [225, 134, 260, 192],\n      \"visible_attributes\": {\n        \"color\": \"silver\",\n        \"material\": \"metal\"\n      },\n      \"description\": \"A silver-colored screw.\"\n    },\n    {\n      \"specific_type\": \"screw\",\n      \"general_category\": \"screw\",\n      \"bbox_2d\": [225, 134, 260, 192],\n      \"visible_attributes\": {\n        \"color\": \"silver\",\n        \"material\": \"metal\"\n      },\n      \"description\": \"A silver-colored screw.\"\n    },\n    {\n      \"specific_type\": \"screw\",\n      \"general_category\": \"screw\",\n      \"bbox_2d\": [225, 134, 260, 192],\n      \"visible_attributes\": {\n        \"color\": \"silver\",\n        \"material\": \"metal\"\n      },\n      \"description\": \"A silver-colored screw.\"\n    },\n    {\n      \"specific_type\": \"screw\",\n      \"general_category\": \"screw\",\n      \"bbox_2d\": [225, 134, 260, 192],\n      \"visible_attributes\":",
+  "perception_meta": {
+    "prompt_is_task_independent": true,
+    "dtype": "bfloat16",
+    "generation_attempts": 3,
+    "attempt_log": [
+      {
+        "attempt": 1,
+        "generated_tokens": 1536,
+        "inference_time_seconds": 375.0,
+        "parsed_cleanly": false,
+        "degenerate": false,
+        "truncated": true,
+        "object_blocks": 17
+      },
+      {
+        "attempt": 2,
+        "generated_tokens": 1536,
+        "inference_time_seconds": 453.5,
+        "parsed_cleanly": false,
+        "degenerate": true,
+        "truncated": true,
+        "object_blocks": 2
+      },
+      {
+        "attempt": 3,
+        "generated_tokens": 1536,
+        "inference_time_seconds": 378.84,
+        "parsed_cleanly": false,
+        "degenerate": true,
+        "truncated": true,
+        "object_blocks": 1
+      }
+    ],
+    "total_inference_time_seconds": 1207.34,
+    "perception_prompt": "You are a visual perception module. Inspect this image carefully and produce a complete object-level inventory of what is visible.\n\nYour job is observation only.\n\nFor every distinct meaningful foreground object in the image:\n- Identify the most specific object subtype that the image visually supports, and put it in \"specific_type\".\n- Identify the broad category that subtype belongs to, and put it in \"general_category\".\n- Localize the object with a bounding box in absolute pixel coordinates [x1, y1, x2, y2] of this image, where x1 < x2 and y1 < y2.\n- Read any visible label, brand, price, or printed text on that object, and record the text exactly as printed.\n- Attach each piece of visible text to the object it physically belongs to.\n- Record the directly observable attributes of that object.\n- Write a short factual description of its visible appearance.\n\nEvery object needs BOTH identity fields, and they are two different levels of the same identity.\n\nWrite \"specific_type\" first, as the most specific identity the image visually justifies. Then write \"general_category\" by taking that specific type and deleting its qualifying words, leaving one broad everyday category word:\n- specific_type \"office chair\" -> general_category \"chair\"\n- specific_type \"leather handbag\" -> general_category \"bag\"\n- specific_type \"running shoe\" -> general_category \"shoe\"\n- specific_type \"desk lamp\" -> general_category \"lamp\"\n- specific_type \"claw hammer\" -> general_category \"hammer\"\n\n\"general_category\" must always be one broad word, never a compound like \"office chair\". \"specific_type\" must always be narrower than \"general_category\", never broader: with general_category \"hammer\", a specific_type of \"claw hammer\" is right and \"hand tool\" or \"tool\" is wrong. If the image does not visually justify any narrower kind, leave \"specific_type\" as an empty string and still fill in \"general_category\".\n\nREADING TEXT IS MANDATORY. Look at every object, and at any tag, label, sticker, sign, or packaging attached to it or resting directly beside it. If you can see any text, number, price, brand, date, or ingredient list, you must transcribe it exactly as printed into that object's \"visible_attributes\". Never leave visible text unrecorded, and never attach one object's text to a different object. Put a price in a \"price\" key, a brand in a \"brand\" key, and the full transcription in a \"visible_text\" key.\n\n\"visible_attributes\" is a free-form dictionary describing that one object. Choose keys that fit that particular object, and use different keys for different kinds of object. Beyond any text you transcribed, record its visible colour and, where the image shows them, the materials and construction of its distinct parts. Possible keys include brand, label, visible_text, price, color, state, condition, material, handle_color, handle_material, head_material, blade, cap_state, package_state, ingredient_text, expiry_text. Whatever visible detail appears in the description must also appear as an attribute. Do not include a key whose value would be empty, unknown, or a filler phrase, and do not pad an entry with generic values such as \"round\" or \"medium\".\n\nRules:\n- List each distinct physical object separately, as its own entry.\n- Do not list the same physical object twice.\n- Do not list background, surfaces, walls, shadows, or reflections as objects.\n- Record only what is directly visible. Do not guess hidden or implied properties.\n- Omit any field you cannot support with visible evidence instead of inventing a value.\n- Do not answer any question or task.\n- Do not rank, compare, recommend, choose, or judge the objects.\n- Do not state what an object is used for, what can be done with it, or what it is suitable for.\n\nReturn ONLY valid JSON. Fill every entry as completely as the image allows, at the level of detail shown here:\n{\n  \"scene_summary\": \"short factual description of the scene\",\n  \"objects\": [\n    {\n      \"specific_type\": \"leather handbag\",\n      \"general_category\": \"bag\",\n      \"bbox_2d\": [x1, y1, x2, y2],\n      \"visible_attributes\": {\n        \"price\": \"$45.00\",\n        \"brand\": \"MILANO\",\n        \"visible_text\": \"MILANO $45.00\",\n        \"color\": \"tan\",\n        \"material\": \"leather\",\n        \"handle_color\": \"dark brown\"\n      },\n      \"description\": \"A tan leather handbag with dark brown handles and a MILANO label.\"\n    },\n    {\n      \"specific_type\": \"office chair\",\n      \"general_category\": \"chair\",\n      \"bbox_2d\": [x1, y1, x2, y2],\n      \"visible_attributes\": {\n        \"color\": \"black\",\n        \"material\": \"mesh back, padded fabric seat\",\n        \"base\": \"five-spoke chrome base on castors\"\n      },\n      \"description\": \"A black office chair with a mesh back and a chrome castor base.\"\n    }\n  ]\n}\n\nThose two entries show the required level of detail, not the contents of this image. Describe only the objects actually present in this image, with attribute keys chosen to fit them.\n\nDo not use markdown fences. Do not add commentary before or after the JSON.",
+    "parse_status": "recovered",
+    "object_count": 17,
+    "objects_with_bounding_box": 17,
+    "generated_tokens": 1536,
+    "hit_token_limit": true,
+    "max_new_tokens": 1536,
+    "model_input_size": [
+      840,
+      448
+    ],
+    "bounding_box_coordinate_space": "absolute pixels in the processed-image space given by 'processed_image_size' (origin top-left, [x1, y1, x2, y2]); 'bounding_box_normalized' holds the same box as 0-1 fractions of image width/height",
+    "min_pixels": 100352,
+    "max_pixels": 401408,
+    "max_image_side": 1280,
+    "peak_process_rss_gb": 1.094,
+    "peak_mps_driver_memory_gb": 19.5,
+    "warnings": [
+      "regenerated 2 time(s) after a structurally corrupt response; kept the least damaged attempt",
+      "Model output was not valid JSON; recovered it block by block.",
+      "recovered 17 object block(s)",
+      "generation hit the token limit; the response is truncated and objects may be missing",
+      "possible duplicate detection: O10 (screw) and O11 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O10 (screw) and O12 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O10 (screw) and O13 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O10 (screw) and O14 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O10 (screw) and O15 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O10 (screw) and O16 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O10 (screw) and O17 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O11 (screw) and O12 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O11 (screw) and O13 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O11 (screw) and O14 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O11 (screw) and O15 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O11 (screw) and O16 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O11 (screw) and O17 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O12 (screw) and O13 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O12 (screw) and O14 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O12 (screw) and O15 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O12 (screw) and O16 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O12 (screw) and O17 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O13 (screw) and O14 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O13 (screw) and O15 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O13 (screw) and O16 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O13 (screw) and O17 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O14 (screw) and O15 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O14 (screw) and O16 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O14 (screw) and O17 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O15 (screw) and O16 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O15 (screw) and O17 (screw) overlap at IoU 1.00",
+      "possible duplicate detection: O16 (screw) and O17 (screw) overlap at IoU 1.00"
+    ]
+  }
+}

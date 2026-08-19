@@ -1,0 +1,149 @@
+{
+  "image": "tools.png",
+  "parse_status": "ok",
+  "counts": {
+    "expected_objects": 4,
+    "detected_objects": 4,
+    "matched_objects": 4,
+    "missed_objects": 0,
+    "duplicate_detections": 0,
+    "optional_detections": 0,
+    "hallucinated_objects": 0
+  },
+  "identity": {
+    "checked": 4,
+    "correct": 3,
+    "accuracy": 0.75
+  },
+  "subtype": {
+    "checked": 4,
+    "correct": 1,
+    "accuracy": 0.25
+  },
+  "ocr": {
+    "checked": 4,
+    "correct": 4,
+    "accuracy": 1.0
+  },
+  "price": {
+    "checked": 4,
+    "correct": 4,
+    "accuracy": 1.0
+  },
+  "text_association": {
+    "errors": 0
+  },
+  "localization": {
+    "boxes_expected": 4,
+    "boxes_present": 4,
+    "boxes_correct": 4,
+    "iou_threshold": 0.5,
+    "mean_iou": 0.937,
+    "accuracy": 1.0
+  },
+  "performance": {
+    "inference_time_seconds": 121.39,
+    "total_inference_time_seconds": 121.39,
+    "generation_attempts": 1,
+    "generated_tokens": 443,
+    "hit_token_limit": false,
+    "peak_mps_driver_memory_gb": 16.594,
+    "peak_process_rss_gb": 1.362,
+    "device": "mps",
+    "dtype": "bfloat16"
+  },
+  "missed": [],
+  "duplicates": [],
+  "hallucinated": [],
+  "optional_detected": [],
+  "identity_errors": [
+    "G4/O4: name 'tool', expected one of ['knife', 'scalpel']"
+  ],
+  "subtype_errors": [
+    "G1/O1: no specific_type given, expected one of ['claw hammer']",
+    "G3/O3: specific_type 'pruning shears', expected one of ['tin snips', 'aviation snips', 'metal snips', 'metal shears', 'sheet metal shears']",
+    "G4/O4: specific_type 'screwdriver', expected one of ['precision knife', 'hobby knife', 'craft knife', 'x-acto knife', 'scalpel']"
+  ],
+  "ocr_errors": [],
+  "price_errors": [],
+  "association_errors": [],
+  "localization_errors": [],
+  "per_object": [
+    {
+      "gt_id": "G1",
+      "gt_label": "hammer",
+      "matched": true,
+      "prediction_id": "O1",
+      "predicted_name": "hammer",
+      "predicted_specific_type": "",
+      "identity": "correct",
+      "subtype": "missing",
+      "text": [
+        {
+          "text": "1.29",
+          "status": "read"
+        }
+      ],
+      "price": "correct",
+      "iou": 0.972,
+      "localization": "correct"
+    },
+    {
+      "gt_id": "G2",
+      "gt_label": "knife",
+      "matched": true,
+      "prediction_id": "O2",
+      "predicted_name": "knife",
+      "predicted_specific_type": "utility knife",
+      "identity": "correct",
+      "subtype": "correct",
+      "text": [
+        {
+          "text": "3.15",
+          "status": "read"
+        }
+      ],
+      "price": "correct",
+      "iou": 0.949,
+      "localization": "correct"
+    },
+    {
+      "gt_id": "G3",
+      "gt_label": "snips",
+      "matched": true,
+      "prediction_id": "O3",
+      "predicted_name": "scissors",
+      "predicted_specific_type": "pruning shears",
+      "identity": "correct",
+      "subtype": "wrong",
+      "text": [
+        {
+          "text": "6.89",
+          "status": "read"
+        }
+      ],
+      "price": "correct",
+      "iou": 0.961,
+      "localization": "correct"
+    },
+    {
+      "gt_id": "G4",
+      "gt_label": "knife",
+      "matched": true,
+      "prediction_id": "O4",
+      "predicted_name": "tool",
+      "predicted_specific_type": "screwdriver",
+      "identity": "wrong",
+      "subtype": "wrong",
+      "text": [
+        {
+          "text": "2.49",
+          "status": "read"
+        }
+      ],
+      "price": "correct",
+      "iou": 0.867,
+      "localization": "correct"
+    }
+  ]
+}

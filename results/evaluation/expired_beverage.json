@@ -1,0 +1,162 @@
+{
+  "image": "expired_beverage.png",
+  "parse_status": "ok",
+  "counts": {
+    "expected_objects": 4,
+    "detected_objects": 4,
+    "matched_objects": 4,
+    "missed_objects": 0,
+    "duplicate_detections": 0,
+    "optional_detections": 0,
+    "hallucinated_objects": 0
+  },
+  "identity": {
+    "checked": 4,
+    "correct": 4,
+    "accuracy": 1.0
+  },
+  "subtype": {
+    "checked": 4,
+    "correct": 0,
+    "accuracy": 0.0
+  },
+  "ocr": {
+    "checked": 8,
+    "correct": 8,
+    "accuracy": 1.0
+  },
+  "price": {
+    "checked": 0,
+    "correct": 0,
+    "accuracy": null
+  },
+  "text_association": {
+    "errors": 1
+  },
+  "localization": {
+    "boxes_expected": 4,
+    "boxes_present": 4,
+    "boxes_correct": 4,
+    "iou_threshold": 0.5,
+    "mean_iou": 0.981,
+    "accuracy": 1.0
+  },
+  "performance": {
+    "inference_time_seconds": 133.07,
+    "total_inference_time_seconds": 642.39,
+    "generation_attempts": 2,
+    "generated_tokens": 545,
+    "hit_token_limit": false,
+    "peak_mps_driver_memory_gb": 16.594,
+    "peak_process_rss_gb": 1.362,
+    "device": "mps",
+    "dtype": "bfloat16"
+  },
+  "missed": [],
+  "duplicates": [],
+  "hallucinated": [],
+  "optional_detected": [],
+  "identity_errors": [],
+  "subtype_errors": [
+    "G1/O1: no specific_type given, expected one of ['iced tea bottle', 'tea bottle', 'glass bottle', 'beverage bottle']",
+    "G2/O2: no specific_type given, expected one of ['soda can', 'lemonade can', 'beverage can', 'drink can', 'aluminum can']",
+    "G3/O3: no specific_type given, expected one of ['water bottle', 'spring water bottle', 'plastic water bottle', 'mineral water bottle']",
+    "G4/O4: no specific_type given, expected one of ['juice carton', 'juice box', 'drink carton', 'beverage carton']"
+  ],
+  "ocr_errors": [],
+  "price_errors": [],
+  "association_errors": [
+    "G2/O2: text 'BEST BY: 11/2021' belongs only to this object but was also copied onto O4"
+  ],
+  "localization_errors": [],
+  "per_object": [
+    {
+      "gt_id": "G1",
+      "gt_label": "bottle",
+      "matched": true,
+      "prediction_id": "O1",
+      "predicted_name": "bottle",
+      "predicted_specific_type": "",
+      "identity": "correct",
+      "subtype": "missing",
+      "text": [
+        {
+          "text": "Mountain Brewed Iced Tea",
+          "status": "read"
+        },
+        {
+          "text": "EXP 2020",
+          "status": "read"
+        }
+      ],
+      "iou": 0.985,
+      "localization": "correct"
+    },
+    {
+      "gt_id": "G2",
+      "gt_label": "can",
+      "matched": true,
+      "prediction_id": "O2",
+      "predicted_name": "can",
+      "predicted_specific_type": "",
+      "identity": "correct",
+      "subtype": "missing",
+      "text": [
+        {
+          "text": "Sunny Splash",
+          "status": "read"
+        },
+        {
+          "text": "BEST BY: 11/2021",
+          "status": "bled"
+        }
+      ],
+      "iou": 0.996,
+      "localization": "correct"
+    },
+    {
+      "gt_id": "G3",
+      "gt_label": "bottle",
+      "matched": true,
+      "prediction_id": "O3",
+      "predicted_name": "bottle",
+      "predicted_specific_type": "",
+      "identity": "correct",
+      "subtype": "missing",
+      "text": [
+        {
+          "text": "Purity Spring Water",
+          "status": "read"
+        },
+        {
+          "text": "EXP: 08/2025",
+          "status": "read"
+        }
+      ],
+      "iou": 0.975,
+      "localization": "correct"
+    },
+    {
+      "gt_id": "G4",
+      "gt_label": "carton",
+      "matched": true,
+      "prediction_id": "O4",
+      "predicted_name": "carton",
+      "predicted_specific_type": "",
+      "identity": "correct",
+      "subtype": "missing",
+      "text": [
+        {
+          "text": "Berry Boost",
+          "status": "read"
+        },
+        {
+          "text": "Pressind",
+          "status": "read"
+        }
+      ],
+      "iou": 0.966,
+      "localization": "correct"
+    }
+  ]
+}

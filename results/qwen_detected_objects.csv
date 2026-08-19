@@ -1,0 +1,375 @@
+image,detected_objects,inference_time_seconds,raw_output
+data/images/allergens_items.png,"[{""object_id"": ""O1"", ""name"": ""broad object category"", ""specific_type"": """", ""bounding_box"": [0, 67, 840, 392], ""visible_attributes"": {""color"": ""wooden"", ""material"": ""wood"", ""condition"": ""new"", ""brand"": ""Nature's Choice"", ""label"": ""Almond & Honey Granola"", ""text"": ""Nature's Choice\nALMOND & HONEY GRANOLA\n**CONTAINS ALMONDS, WHEAT, MILK"", ""price"": ""not applicable""}, ""description"": ""A box of Nature's Choice Almond & Honey Granola on a wooden surface.""}, {""object_id"": ""O2"", ""name"": ""broad object category"", ""specific_type"": """", ""bounding_box"": [302, 96, 761, 456], ""visible_attributes"": {""color"": ""brown"", ""material"": ""paper"", ""condition"": ""new"", ""brand"": ""PureHarvest"", ""label"": ""Organic Vegetable Chips Sea Salt"", ""text"": ""PureHarvest\nORGANIC\nVEGETABLE CHIPS\nSea Salt\nNO ALLERGENS - NO NUTS, NO GLUTEN, NO DAIRY, NO SOY"", ""price"": ""not applicable""}, ""description"": ""A box of PureHarvest Organic Vegetable Chips Sea Salt on a wooden surface.""}, {""object_id"": ""O3"", ""name"": ""broad object category"", ""specific_type"": """", ""bounding_box"": [124, 163, 377, 459], ""visible_attributes"": {""color"": ""red, yellow, blue"", ""material"": ""paper"", ""condition"": ""new"", ""brand"": ""NutriSnap"", ""label"": ""Peanut Butter Crunch Bar"", ""text"": ""NutriSnap\nPEANUT BUTTER CRUNCH BAR\n*CONTAINS PEANUTS, SOY, MILK"", ""price"": ""not applicable""}, ""description"": ""A NutriSnap Peanut Butter Crunch Bar on a wooden surface.""}, {""object_id"": ""O4"", ""name"": ""broad object category"", ""specific_type"": """", ""bounding_box"": [771, 190, 961, 456], ""visible_attributes"": {""color"": ""blue, white"", ""material"": ""cardboard"", ""condition"": ""new"", ""brand"": ""Baker's Select"", ""label"": ""Double Chocolate Oat Cookies"", ""text"": ""Baker's Select\nDOUBLE CHOCOLATE OAT COOKIES\nCONTAINS EGGS, MILK, SOY"", ""price"": ""not applicable""}, ""description"": ""A box of Baker's Select Double Chocolate Oat Cookies on a wooden surface.""}]",78.401,"```json
+{
+  ""objects"": [
+    {
+      ""name"": ""broad object category"",
+      ""specific_type"": ""broad object category"",
+      ""bounding_box"": [0, 67, 840, 392],
+      ""visible_attributes"": {
+        ""color"": ""wooden"",
+        ""material"": ""wood"",
+        ""condition"": ""new"",
+        ""brand"": ""Nature's Choice"",
+        ""label"": ""Almond & Honey Granola"",
+        ""text"": ""Nature's Choice\nALMOND & HONEY GRANOLA\n**CONTAINS ALMONDS, WHEAT, MILK"",
+        ""price"": ""not applicable""
+      },
+      ""description"": ""A box of Nature's Choice Almond & Honey Granola on a wooden surface.""
+    },
+    {
+      ""name"": ""broad object category"",
+      ""specific_type"": ""broad object category"",
+      ""bounding_box"": [215, 67, 541, 320],
+      ""visible_attributes"": {
+        ""color"": ""brown"",
+        ""material"": ""paper"",
+        ""condition"": ""new"",
+        ""brand"": ""PureHarvest"",
+        ""label"": ""Organic Vegetable Chips Sea Salt"",
+        ""text"": ""PureHarvest\nORGANIC\nVEGETABLE CHIPS\nSea Salt\nNO ALLERGENS - NO NUTS, NO GLUTEN, NO DAIRY, NO SOY"",
+        ""price"": ""not applicable""
+      },
+      ""description"": ""A box of PureHarvest Organic Vegetable Chips Sea Salt on a wooden surface.""
+    },
+    {
+      ""name"": ""broad object category"",
+      ""specific_type"": ""broad object category"",
+      ""bounding_box"": [88, 114, 268, 322],
+      ""visible_attributes"": {
+        ""color"": ""red, yellow, blue"",
+        ""material"": ""paper"",
+        ""condition"": ""new"",
+        ""brand"": ""NutriSnap"",
+        ""label"": ""Peanut Butter Crunch Bar"",
+        ""text"": ""NutriSnap\nPEANUT BUTTER CRUNCH BAR\n*CONTAINS PEANUTS, SOY, MILK"",
+        ""price"": ""not applicable""
+      },
+      ""description"": ""A NutriSnap Peanut Butter Crunch Bar on a wooden surface.""
+    },
+    {
+      ""name"": ""broad object category"",
+      ""specific_type"": ""broad object category"",
+      ""bounding_box"": [548, 133, 683, 320],
+      ""visible_attributes"": {
+        ""color"": ""blue, white"",
+        ""material"": ""cardboard"",
+        ""condition"": ""new"",
+        ""brand"": ""Baker's Select"",
+        ""label"": ""Double Chocolate Oat Cookies"",
+        ""text"": ""Baker's Select\nDOUBLE CHOCOLATE OAT COOKIES\nCONTAINS EGGS, MILK, SOY"",
+        ""price"": ""not applicable""
+      },
+      ""description"": ""A box of Baker's Select Double Chocolate Oat Cookies on a wooden surface.""
+    }
+  ]
+}
+```"
+data/images/bottles_5drinks.png,"[{""object_id"": ""O1"", ""name"": ""bottles"", ""specific_type"": """", ""bounding_box"": [201, 127, 305, 478], ""visible_attributes"": {""color"": ""dark brown"", ""material"": ""glass"", ""brand"": ""Coca-Cola"", ""label"": ""Coca-Cola"", ""price"": ""$2.10""}, ""description"": ""A bottle of Coca-Cola soda.""}, {""object_id"": ""O2"", ""name"": ""bottles"", ""specific_type"": """", ""bounding_box"": [332, 130, 425, 478], ""visible_attributes"": {""color"": ""light green"", ""material"": ""glass"", ""brand"": ""Sprite"", ""label"": ""Sprite"", ""price"": ""$1.95""}, ""description"": ""A bottle of Sprite soda.""}, {""object_id"": ""O3"", ""name"": ""bottles"", ""specific_type"": """", ""bounding_box"": [463, 143, 561, 478], ""visible_attributes"": {""color"": ""clear"", ""material"": ""plastic"", ""brand"": ""Evian"", ""label"": ""Evian Mineral Water"", ""price"": ""$2.39""}, ""description"": ""A bottle of Evian mineral water.""}, {""object_id"": ""O4"", ""name"": ""bottles"", ""specific_type"": """", ""bounding_box"": [612, 130, 685, 478], ""visible_attributes"": {""color"": ""orange"", ""material"": ""glass"", ""brand"": ""Fanta"", ""label"": ""Fanta Orange"", ""price"": ""$2.95""}, ""description"": ""A bottle of Fanta orange soda.""}, {""object_id"": ""O5"", ""name"": ""bottles"", ""specific_type"": """", ""bounding_box"": [726, 134, 843, 478], ""visible_attributes"": {""color"": ""clear"", ""material"": ""glass"", ""brand"": ""Empty Bottle"", ""label"": ""Empty Bottle"", ""price"": ""$0.00""}, ""description"": ""An empty glass bottle with a tag.""}]",64.305,"```json
+{
+  ""objects"": [
+    {
+      ""name"": ""bottles"",
+      ""specific_type"": ""bottles"",
+      ""bounding_box"": [143, 89, 217, 335],
+      ""visible_attributes"": {
+        ""color"": ""dark brown"",
+        ""material"": ""glass"",
+        ""brand"": ""Coca-Cola"",
+        ""label"": ""Coca-Cola"",
+        ""price"": ""$2.10""
+      },
+      ""description"": ""A bottle of Coca-Cola soda.""
+    },
+    {
+      ""name"": ""bottles"",
+      ""specific_type"": ""bottles"",
+      ""bounding_box"": [236, 91, 302, 335],
+      ""visible_attributes"": {
+        ""color"": ""light green"",
+        ""material"": ""glass"",
+        ""brand"": ""Sprite"",
+        ""label"": ""Sprite"",
+        ""price"": ""$1.95""
+      },
+      ""description"": ""A bottle of Sprite soda.""
+    },
+    {
+      ""name"": ""bottles"",
+      ""specific_type"": ""bottles"",
+      ""bounding_box"": [329, 100, 399, 335],
+      ""visible_attributes"": {
+        ""color"": ""clear"",
+        ""material"": ""plastic"",
+        ""brand"": ""Evian"",
+        ""label"": ""Evian Mineral Water"",
+        ""price"": ""$2.39""
+      },
+      ""description"": ""A bottle of Evian mineral water.""
+    },
+    {
+      ""name"": ""bottles"",
+      ""specific_type"": ""bottles"",
+      ""bounding_box"": [435, 91, 487, 335],
+      ""visible_attributes"": {
+        ""color"": ""orange"",
+        ""material"": ""glass"",
+        ""brand"": ""Fanta"",
+        ""label"": ""Fanta Orange"",
+        ""price"": ""$2.95""
+      },
+      ""description"": ""A bottle of Fanta orange soda.""
+    },
+    {
+      ""name"": ""bottles"",
+      ""specific_type"": ""bottles"",
+      ""bounding_box"": [516, 94, 599, 335],
+      ""visible_attributes"": {
+        ""color"": ""clear"",
+        ""material"": ""glass"",
+        ""brand"": ""Empty Bottle"",
+        ""label"": ""Empty Bottle"",
+        ""price"": ""$0.00""
+      },
+      ""description"": ""An empty glass bottle with a tag.""
+    }
+  ]
+}
+```"
+data/images/closest_tool_tight_screw.png,"[{""object_id"": ""O1"", ""name"": ""hammer"", ""specific_type"": ""wooden handle"", ""bounding_box"": [540, 309, 872, 463], ""visible_attributes"": {""color"": ""black and silver"", ""material"": ""wood and metal""}, ""description"": ""A hammer with a wooden handle and a metal head.""}, {""object_id"": ""O2"", ""name"": ""pocket knife"", ""specific_type"": ""red blade"", ""bounding_box"": [416, 398, 577, 485], ""visible_attributes"": {""color"": ""red"", ""material"": ""metal""}, ""description"": ""A red pocket knife with a metallic blade.""}, {""object_id"": ""O3"", ""name"": ""screwdriver"", ""specific_type"": ""blue handle"", ""bounding_box"": [692, 264, 954, 325], ""visible_attributes"": {""color"": ""blue"", ""material"": ""plastic and metal""}, ""description"": ""A screwdriver with a blue plastic handle.""}, {""object_id"": ""O4"", ""name"": ""hammer"", ""specific_type"": ""wooden handle"", ""bounding_box"": [540, 309, 872, 463], ""visible_attributes"": {""color"": ""black and silver"", ""material"": ""wood and metal""}, ""description"": ""A hammer with a wooden handle and a metal head.""}, {""object_id"": ""O5"", ""name"": ""pocket knife"", ""specific_type"": ""red blade"", ""bounding_box"": [416, 398, 577, 485], ""visible_attributes"": {""color"": ""red"", ""material"": ""metal""}, ""description"": ""A red pocket knife with a metallic blade.""}, {""object_id"": ""O6"", ""name"": ""screwdriver"", ""specific_type"": ""blue handle"", ""bounding_box"": [692, 264, 954, 325], ""visible_attributes"": {""color"": ""blue"", ""material"": ""plastic and metal""}, ""description"": ""A screwdriver with a blue plastic handle.""}]",61.268,"```json
+{
+  ""objects"": [
+    {
+      ""name"": ""hammer"",
+      ""specific_type"": ""wooden handle"",
+      ""bounding_box"": [384, 217, 620, 325],
+      ""visible_attributes"": {
+        ""color"": ""black and silver"",
+        ""material"": ""wood and metal""
+      },
+      ""description"": ""A hammer with a wooden handle and a metal head.""
+    },
+    {
+      ""name"": ""pocket knife"",
+      ""specific_type"": ""red blade"",
+      ""bounding_box"": [296, 279, 410, 340],
+      ""visible_attributes"": {
+        ""color"": ""red"",
+        ""material"": ""metal""
+      },
+      ""description"": ""A red pocket knife with a metallic blade.""
+    },
+    {
+      ""name"": ""screwdriver"",
+      ""specific_type"": ""blue handle"",
+      ""bounding_box"": [492, 185, 678, 228],
+      ""visible_attributes"": {
+        ""color"": ""blue"",
+        ""material"": ""plastic and metal""
+      },
+      ""description"": ""A screwdriver with a blue plastic handle.""
+    },
+    {
+      ""name"": ""hammer"",
+      ""specific_type"": ""wooden handle"",
+      ""bounding_box"": [384, 217, 620, 325],
+      ""visible_attributes"": {
+        ""color"": ""black and silver"",
+        ""material"": ""wood and metal""
+      },
+      ""description"": ""A hammer with a wooden handle and a metal head.""
+    },
+    {
+      ""name"": ""pocket knife"",
+      ""specific_type"": ""red blade"",
+      ""bounding_box"": [296, 279, 410, 340],
+      ""visible_attributes"": {
+        ""color"": ""red"",
+        ""material"": ""metal""
+      },
+      ""description"": ""A red pocket knife with a metallic blade.""
+    },
+    {
+      ""name"": ""screwdriver"",
+      ""specific_type"": ""blue handle"",
+      ""bounding_box"": [492, 185, 678, 228],
+      ""visible_attributes"": {
+        ""color"": ""blue"",
+        ""material"": ""plastic and metal""
+      },
+      ""description"": ""A screwdriver with a blue plastic handle.""
+    }
+  ]
+}
+```"
+data/images/expired_beverage.png,"[{""object_id"": ""O1"", ""name"": ""bottle"", ""specific_type"": ""glass bottle"", ""bounding_box"": [125, 37, 287, 509], ""visible_attributes"": {""color"": ""brown"", ""material"": ""glass"", ""condition"": ""used"", ""brand"": ""Mountain Brewed"", ""label"": ""Iced Tea"", ""best_by_date"": ""11/22/2021"", ""expiration_date"": ""SEP 2020""}, ""description"": ""A glass bottle of Mountain Brewed Iced Tea with a brown label and a metal cap.""}, {""object_id"": ""O2"", ""name"": ""can"", ""specific_type"": ""aluminum can"", ""bounding_box"": [228, 160, 509, 509], ""visible_attributes"": {""color"": ""yellow"", ""material"": ""aluminum"", ""brand"": ""Sunny Splash"", ""label"": ""Lemonade Soda"", ""best_by_date"": ""11/22/2021"", ""expiration_date"": ""SEP 2020""}, ""description"": ""An aluminum can of Sunny Splash Lemonade Soda with a yellow label and a silver lid.""}, {""object_id"": ""O3"", ""name"": ""bottle"", ""specific_type"": ""plastic bottle"", ""bounding_box"": [537, 40, 715, 509], ""visible_attributes"": {""color"": ""clear"", ""material"": ""plastic"", ""condition"": ""used"", ""brand"": ""Purity Spring Water"", ""label"": ""Purity Spring Water"", ""best_by_date"": ""08/20/2025"", ""expiration_date"": ""NOT EXPIRED""}, ""description"": ""A clear plastic bottle of Purity Spring Water with a blue label and a white cap.""}, {""object_id"": ""O4"", ""name"": ""carton"", ""specific_type"": ""cardboard carton"", ""bounding_box"": [757, 160, 931, 509], ""visible_attributes"": {""color"": ""pink"", ""material"": ""cardboard"", ""brand"": ""Pressind"", ""label"": ""Berry Boost Juice Blend"", ""best_by_date"": ""11/22/2021"", ""expiration_date"": ""NOT EXPIRED""}, ""description"": ""A pink cardboard carton of Pressind Berry Boost Juice Blend with a red label and a purple cap.""}]",67.203,"```json
+{
+  ""objects"": [
+    {
+      ""name"": ""bottle"",
+      ""specific_type"": ""glass bottle"",
+      ""bounding_box"": [89, 26, 204, 357],
+      ""visible_attributes"": {
+        ""color"": ""brown"",
+        ""material"": ""glass"",
+        ""condition"": ""used"",
+        ""brand"": ""Mountain Brewed"",
+        ""label"": ""Iced Tea"",
+        ""best_by_date"": ""11/22/2021"",
+        ""expiration_date"": ""SEP 2020""
+      },
+      ""description"": ""A glass bottle of Mountain Brewed Iced Tea with a brown label and a metal cap.""
+    },
+    {
+      ""name"": ""can"",
+      ""specific_type"": ""aluminum can"",
+      ""bounding_box"": [162, 112, 362, 357],
+      ""visible_attributes"": {
+        ""color"": ""yellow"",
+        ""material"": ""aluminum"",
+        ""brand"": ""Sunny Splash"",
+        ""label"": ""Lemonade Soda"",
+        ""best_by_date"": ""11/22/2021"",
+        ""expiration_date"": ""SEP 2020""
+      },
+      ""description"": ""An aluminum can of Sunny Splash Lemonade Soda with a yellow label and a silver lid.""
+    },
+    {
+      ""name"": ""bottle"",
+      ""specific_type"": ""plastic bottle"",
+      ""bounding_box"": [382, 28, 508, 357],
+      ""visible_attributes"": {
+        ""color"": ""clear"",
+        ""material"": ""plastic"",
+        ""condition"": ""used"",
+        ""brand"": ""Purity Spring Water"",
+        ""label"": ""Purity Spring Water"",
+        ""best_by_date"": ""08/20/2025"",
+        ""expiration_date"": ""NOT EXPIRED""
+      },
+      ""description"": ""A clear plastic bottle of Purity Spring Water with a blue label and a white cap.""
+    },
+    {
+      ""name"": ""carton"",
+      ""specific_type"": ""cardboard carton"",
+      ""bounding_box"": [538, 112, 662, 357],
+      ""visible_attributes"": {
+        ""color"": ""pink"",
+        ""material"": ""cardboard"",
+        ""brand"": ""Pressind"",
+        ""label"": ""Berry Boost Juice Blend"",
+        ""best_by_date"": ""11/22/2021"",
+        ""expiration_date"": ""NOT EXPIRED""
+      },
+      ""description"": ""A pink cardboard carton of Pressind Berry Boost Juice Blend with a red label and a purple cap.""
+    }
+  ]
+}
+```"
+data/images/tools.png,"[{""object_id"": ""O1"", ""name"": ""hammer"", ""specific_type"": """", ""bounding_box"": [145, 120, 297, 394], ""visible_attributes"": {""color"": ""silver"", ""material"": ""wooden handle""}, ""description"": ""A hammer with a wooden handle and a metallic head.""}, {""object_id"": ""O2"", ""name"": ""utility knife"", ""specific_type"": ""box cutter"", ""bounding_box"": [373, 91, 484, 394], ""visible_attributes"": {""color"": ""yellow"", ""material"": ""plastic body with green handle""}, ""description"": ""A yellow utility knife with a green plastic handle.""}, {""object_id"": ""O3"", ""name"": ""scissors"", ""specific_type"": ""pruning shears"", ""bounding_box"": [549, 63, 716, 421], ""visible_attributes"": {""color"": ""black"", ""material"": ""metal blades, black plastic handles""}, ""description"": ""A pair of black-handled pruning shears with metal blades.""}, {""object_id"": ""O4"", ""name"": ""knife"", ""specific_type"": ""utility knife"", ""bounding_box"": [810, 154, 837, 405], ""visible_attributes"": {""color"": ""silver"", ""material"": ""metal blade""}, ""description"": ""A small silver utility knife with a pointed tip.""}]",42.238,"```json
+{
+  ""objects"": [
+    {
+      ""name"": ""hammer"",
+      ""specific_type"": """",
+      ""bounding_box"": [103, 84, 211, 276],
+      ""visible_attributes"": {
+        ""color"": ""silver"",
+        ""material"": ""wooden handle""
+      },
+      ""description"": ""A hammer with a wooden handle and a metallic head.""
+    },
+    {
+      ""name"": ""utility knife"",
+      ""specific_type"": ""box cutter"",
+      ""bounding_box"": [265, 64, 344, 276],
+      ""visible_attributes"": {
+        ""color"": ""yellow"",
+        ""material"": ""plastic body with green handle""
+      },
+      ""description"": ""A yellow utility knife with a green plastic handle.""
+    },
+    {
+      ""name"": ""scissors"",
+      ""specific_type"": ""pruning shears"",
+      ""bounding_box"": [390, 44, 509, 295],
+      ""visible_attributes"": {
+        ""color"": ""black"",
+        ""material"": ""metal blades, black plastic handles""
+      },
+      ""description"": ""A pair of black-handled pruning shears with metal blades.""
+    },
+    {
+      ""name"": ""knife"",
+      ""specific_type"": ""utility knife"",
+      ""bounding_box"": [576, 108, 595, 284],
+      ""visible_attributes"": {
+        ""color"": ""silver"",
+        ""material"": ""metal blade""
+      },
+      ""description"": ""A small silver utility knife with a pointed tip.""
+    }
+  ]
+}
+```"
+data/images/water_containers.png,"[{""object_id"": ""O1"", ""name"": ""bucket"", ""specific_type"": ""blue plastic bucket"", ""bounding_box"": [60, 255, 260, 442], ""visible_attributes"": {""color"": ""blue"", ""material"": ""plastic""}, ""description"": ""A blue plastic bucket with a metal handle.""}, {""object_id"": ""O2"", ""name"": ""bowl"", ""specific_type"": ""clear glass bowl"", ""bounding_box"": [241, 327, 444, 461], ""visible_attributes"": {""material"": ""glass""}, ""description"": ""A clear glass bowl with a metal handle.""}, {""object_id"": ""O3"", ""name"": ""cup"", ""specific_type"": ""metal cup"", ""bounding_box"": [454, 375, 549, 459], ""visible_attributes"": {""material"": ""metal""}, ""description"": ""A small metal cup with a handle.""}, {""object_id"": ""O4"", ""name"": ""box"", ""specific_type"": ""cardboard box"", ""bounding_box"": [412, 190, 695, 428], ""visible_attributes"": {""label"": ""STORAGE/BOOKS""}, ""description"": ""A cardboard box labeled 'STORAGE/BOOKS'.""}, {""object_id"": ""O5"", ""name"": ""basket"", ""specific_type"": ""wicker basket"", ""bounding_box"": [730, 170, 996, 461], ""visible_attributes"": {""material"": ""wicker""}, ""description"": ""A wicker basket containing gardening tools and books.""}, {""object_id"": ""O6"", ""name"": ""container"", ""specific_type"": ""plastic container"", ""bounding_box"": [584, 307, 743, 456], ""visible_attributes"": {""material"": ""plastic""}, ""description"": ""A plastic container with a lid.""}]",54.370,"```json
+{
+  ""objects"": [
+    {
+      ""name"": ""bucket"",
+      ""specific_type"": ""blue plastic bucket"",
+      ""bounding_box"": [43, 179, 185, 310],
+      ""visible_attributes"": {
+        ""color"": ""blue"",
+        ""material"": ""plastic""
+      },
+      ""description"": ""A blue plastic bucket with a metal handle.""
+    },
+    {
+      ""name"": ""bowl"",
+      ""specific_type"": ""clear glass bowl"",
+      ""bounding_box"": [171, 229, 316, 323],
+      ""visible_attributes"": {
+        ""material"": ""glass""
+      },
+      ""description"": ""A clear glass bowl with a metal handle.""
+    },
+    {
+      ""name"": ""cup"",
+      ""specific_type"": ""metal cup"",
+      ""bounding_box"": [323, 263, 390, 322],
+      ""visible_attributes"": {
+        ""material"": ""metal""
+      },
+      ""description"": ""A small metal cup with a handle.""
+    },
+    {
+      ""name"": ""box"",
+      ""specific_type"": ""cardboard box"",
+      ""bounding_box"": [293, 133, 494, 300],
+      ""visible_attributes"": {
+        ""label"": ""STORAGE/BOOKS""
+      },
+      ""description"": ""A cardboard box labeled 'STORAGE/BOOKS'.""
+    },
+    {
+      ""name"": ""basket"",
+      ""specific_type"": ""wicker basket"",
+      ""bounding_box"": [519, 119, 708, 323],
+      ""visible_attributes"": {
+        ""material"": ""wicker""
+      },
+      ""description"": ""A wicker basket containing gardening tools and books.""
+    },
+    {
+      ""name"": ""container"",
+      ""specific_type"": ""plastic container"",
+      ""bounding_box"": [415, 215, 528, 320],
+      ""visible_attributes"": {
+        ""material"": ""plastic""
+      },
+      ""description"": ""A plastic container with a lid.""
+    }
+  ]
+}
+```"

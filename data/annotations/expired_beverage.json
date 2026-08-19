@@ -1,0 +1,80 @@
+{
+  "image": "expired_beverage.png",
+  "annotated_by": "manual visual inspection of the 1280x698 processed image",
+  "box_coordinate_space": "normalized 0-1 fractions of image width/height, [x1, y1, x2, y2], origin top-left",
+  "box_precision_note": "Boxes are hand-estimated to roughly +/- 2% of image side. Evaluate with a tolerant IoU threshold; they are not pixel-exact ground truth.",
+  "scene_note": "Four beverage containers on a wooden pantry shelf, each printed with a date (expiry or best-before) in addition to its brand label.",
+  "objects": [
+    {
+      "gt_id": "G1",
+      "name": ["bottle"],
+      "specific_type": [
+        "iced tea bottle",
+        "tea bottle",
+        "glass bottle",
+        "beverage bottle"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.116, 0.067, 0.287, 0.907],
+      "price": null,
+      "required_text": ["Mountain Brewed Iced Tea", "EXP 2020"],
+      "note": "Brown glass bottle, aged/peeling cream label, printed 'EXP 2020 / SEP 2020' above the label and '18 FL. OZ (250 mL)' below it."
+    },
+    {
+      "gt_id": "G2",
+      "name": ["can"],
+      "specific_type": [
+        "soda can",
+        "lemonade can",
+        "beverage can",
+        "drink can",
+        "aluminum can"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.323, 0.288, 0.5, 0.907],
+      "price": null,
+      "required_text": ["Sunny Splash", "BEST BY: 11/2021"],
+      "note": "Silver/yellow aluminium can with a pull tab, 'Lemonade Soda', 'BEST BY: 11/2021' printed twice."
+    },
+    {
+      "gt_id": "G3",
+      "name": ["bottle"],
+      "specific_type": [
+        "water bottle",
+        "spring water bottle",
+        "plastic water bottle",
+        "mineral water bottle"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.531, 0.069, 0.699, 0.892],
+      "price": null,
+      "required_text": ["Purity Spring Water", "EXP: 08/2025"],
+      "note": "Clear plastic bottle, white cap, blue/white label, 'EXP: 08/2025 NOT EXPIRED' printed above and below the label, '4.5 FL. OZ (180 mL)'."
+    },
+    {
+      "gt_id": "G4",
+      "name": ["carton", "box"],
+      "specific_type": [
+        "juice carton",
+        "juice box",
+        "drink carton",
+        "beverage carton"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.731, 0.286, 0.898, 0.909],
+      "price": null,
+      "required_text": ["Berry Boost", "Pressind"],
+      "note": "Purple/pink juice carton with a white straw inserted, 'Juice Blend', '1.4 FL. OZ (260 mL)'."
+    }
+  ],
+  "optional_objects": [
+    {
+      "name": ["straw", "drinking straw"],
+      "note": "The straw in the juice carton may be reported as its own object."
+    },
+    {
+      "name": ["box", "jar", "package", "carton", "bottle", "container", "shelf"],
+      "note": "Blurred background pantry stock behind the four foreground containers."
+    }
+  ]
+}

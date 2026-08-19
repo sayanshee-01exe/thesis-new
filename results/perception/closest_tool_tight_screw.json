@@ -1,0 +1,228 @@
+{
+  "image": "closest_tool_tight_screw.png",
+  "image_path": "/Users/shee_sayan/Documents/Thesis-with-new-approach-2/images/closest_tool_tight_screw.png",
+  "original_image_size": [
+    2816,
+    1536
+  ],
+  "processed_image_size": [
+    1280,
+    698
+  ],
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "device": "mps",
+  "inference_time_seconds": 133.19,
+  "scene_summary": "A workshop setting with various tools and wooden blocks on a workbench.",
+  "objects": [
+    {
+      "object_id": "O1",
+      "name": "block",
+      "specific_type": "wooden block",
+      "bounding_box": [
+        111,
+        308,
+        715,
+        597
+      ],
+      "bounding_box_normalized": [
+        0.0869,
+        0.442,
+        0.5583,
+        0.8549
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "light brown",
+        "material": "wood",
+        "shape": "rectangular"
+      },
+      "description": "A light brown wooden block with a nail embedded in it."
+    },
+    {
+      "object_id": "O2",
+      "name": "tool",
+      "specific_type": "screwdriver",
+      "bounding_box": [
+        631,
+        238,
+        884,
+        307
+      ],
+      "bounding_box_normalized": [
+        0.4929,
+        0.3415,
+        0.6905,
+        0.4397
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "brown",
+        "material": "wood",
+        "handle_color": "brown",
+        "head_material": "metal"
+      },
+      "description": "A brown-handled screwdriver with a metal head."
+    },
+    {
+      "object_id": "O3",
+      "name": "tool",
+      "specific_type": "hammer",
+      "bounding_box": [
+        678,
+        393,
+        1090,
+        576
+      ],
+      "bounding_box_normalized": [
+        0.5298,
+        0.5625,
+        0.8512,
+        0.8259
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "brown",
+        "material": "wood",
+        "handle_color": "brown",
+        "head_material": "metal"
+      },
+      "description": "A brown-handled hammer with a metal head."
+    },
+    {
+      "object_id": "O4",
+      "name": "fastener",
+      "specific_type": "screw",
+      "bounding_box": [
+        437,
+        313,
+        459,
+        385
+      ],
+      "bounding_box_normalized": [
+        0.3417,
+        0.4487,
+        0.3583,
+        0.5513
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "silver",
+        "material": "metal"
+      },
+      "description": "A silver-colored screw."
+    },
+    {
+      "object_id": "O5",
+      "name": "container",
+      "specific_type": "jars",
+      "bounding_box": [
+        90,
+        287,
+        186,
+        385
+      ],
+      "bounding_box_normalized": [
+        0.0702,
+        0.4107,
+        0.1452,
+        0.5513
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "clear",
+        "material": "glass"
+      },
+      "description": "Two clear glass jars containing screws."
+    },
+    {
+      "object_id": "O6",
+      "name": "tool",
+      "specific_type": "screwdriver",
+      "bounding_box": [
+        866,
+        333,
+        1190,
+        405
+      ],
+      "bounding_box_normalized": [
+        0.6762,
+        0.4777,
+        0.9298,
+        0.5804
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "blue",
+        "material": "plastic",
+        "handle_color": "blue",
+        "head_material": "metal"
+      },
+      "description": "A blue-handled screwdriver with a metal head."
+    },
+    {
+      "object_id": "O7",
+      "name": "tool",
+      "specific_type": "screwdriver",
+      "bounding_box": [
+        933,
+        227,
+        1059,
+        276
+      ],
+      "bounding_box_normalized": [
+        0.7286,
+        0.3259,
+        0.8274,
+        0.3951
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "color": "red",
+        "material": "plastic",
+        "handle_color": "red",
+        "head_material": "metal"
+      },
+      "description": "A red-handled screwdriver with a metal head."
+    }
+  ],
+  "raw_model_output": "```json\n{\n  \"scene_summary\": \"A workshop setting with various tools and wooden blocks on a workbench.\",\n  \"objects\": [\n    {\n      \"specific_type\": \"wooden block\",\n      \"general_category\": \"block\",\n      \"bbox_2d\": [73, 198, 469, 383],\n      \"visible_attributes\": {\n        \"color\": \"light brown\",\n        \"material\": \"wood\",\n        \"shape\": \"rectangular\"\n      },\n      \"description\": \"A light brown wooden block with a nail embedded in it.\"\n    },\n    {\n      \"specific_type\": \"screwdriver\",\n      \"general_category\": \"tool\",\n      \"bbox_2d\": [414, 153, 580, 197],\n      \"visible_attributes\": {\n        \"color\": \"brown\",\n        \"material\": \"wood\",\n        \"handle_color\": \"brown\",\n        \"head_material\": \"metal\"\n      },\n      \"description\": \"A brown-handled screwdriver with a metal head.\"\n    },\n    {\n      \"specific_type\": \"hammer\",\n      \"general_category\": \"tool\",\n      \"bbox_2d\": [445, 252, 715, 370],\n      \"visible_attributes\": {\n        \"color\": \"brown\",\n        \"material\": \"wood\",\n        \"handle_color\": \"brown\",\n        \"head_material\": \"metal\"\n      },\n      \"description\": \"A brown-handled hammer with a metal head.\"\n    },\n    {\n      \"specific_type\": \"screw\",\n      \"general_category\": \"fastener\",\n      \"bbox_2d\": [287, 201, 301, 247],\n      \"visible_attributes\": {\n        \"color\": \"silver\",\n        \"material\": \"metal\"\n      },\n      \"description\": \"A silver-colored screw.\"\n    },\n    {\n      \"specific_type\": \"jars\",\n      \"general_category\": \"container\",\n      \"bbox_2d\": [59, 184, 122, 247],\n      \"visible_attributes\": {\n        \"color\": \"clear\",\n        \"material\": \"glass\"\n      },\n      \"description\": \"Two clear glass jars containing screws.\"\n    },\n    {\n      \"specific_type\": \"screwdriver\",\n      \"general_category\": \"tool\",\n      \"bbox_2d\": [568, 214, 781, 260],\n      \"visible_attributes\": {\n        \"color\": \"blue\",\n        \"material\": \"plastic\",\n        \"handle_color\": \"blue\",\n        \"head_material\": \"metal\"\n      },\n      \"description\": \"A blue-handled screwdriver with a metal head.\"\n    },\n    {\n      \"specific_type\": \"screwdriver\",\n      \"general_category\": \"tool\",\n      \"bbox_2d\": [612, 146, 695, 177],\n      \"visible_attributes\": {\n        \"color\": \"red\",\n        \"material\": \"plastic\",\n        \"handle_color\": \"red\",\n        \"head_material\": \"metal\"\n      },\n      \"description\": \"A red-handled screwdriver with a metal head.\"\n    },\n    {\n      \"specific_type\": \"screwdriver\",\n      \"general_category\": \"tool\",\n      \"bbox_2d\": [528, 148, 616, 179],\n      \"visible_attributes\": {\n        \"color\": \"black\",\n        \"material\": \"plastic\",\n        \"handle_color\": \"black\",\n        \"head_material\": \"metal\"\n      },\n      \"description\": \"A black-handled screwdriver with a metal head.\"",
+  "perception_meta": {
+    "prompt_is_task_independent": true,
+    "dtype": "bfloat16",
+    "generation_attempts": 1,
+    "attempt_log": [
+      {
+        "attempt": 1,
+        "generated_tokens": 800,
+        "inference_time_seconds": 133.19,
+        "parsed_cleanly": false,
+        "degenerate": false,
+        "truncated": true,
+        "object_blocks": 7
+      }
+    ],
+    "total_inference_time_seconds": 133.19,
+    "perception_prompt": "You are a visual perception module. Inspect this image carefully and produce a complete object-level inventory of what is visible.\n\nYour job is observation only.\n\nFor every distinct meaningful foreground object in the image:\n- Identify the most specific object subtype that the image visually supports, and put it in \"specific_type\".\n- Identify the broad category that subtype belongs to, and put it in \"general_category\".\n- Localize the object with a bounding box in absolute pixel coordinates [x1, y1, x2, y2] of this image, where x1 < x2 and y1 < y2.\n- Read any visible label, brand, price, or printed text on that object, and record the text exactly as printed.\n- Attach each piece of visible text to the object it physically belongs to.\n- Record the directly observable attributes of that object.\n- Write a short factual description of its visible appearance.\n\nEvery object needs BOTH identity fields, and they are two different levels of the same identity.\n\nWrite \"specific_type\" first, as the most specific identity the image visually justifies. Then write \"general_category\" by taking that specific type and deleting its qualifying words, leaving one broad everyday category word:\n- specific_type \"office chair\" -> general_category \"chair\"\n- specific_type \"leather handbag\" -> general_category \"bag\"\n- specific_type \"running shoe\" -> general_category \"shoe\"\n- specific_type \"desk lamp\" -> general_category \"lamp\"\n- specific_type \"claw hammer\" -> general_category \"hammer\"\n\n\"general_category\" must always be one broad word, never a compound like \"office chair\". \"specific_type\" must always be narrower than \"general_category\", never broader: with general_category \"hammer\", a specific_type of \"claw hammer\" is right and \"hand tool\" or \"tool\" is wrong. If the image does not visually justify any narrower kind, leave \"specific_type\" as an empty string and still fill in \"general_category\".\n\nREADING TEXT IS MANDATORY. Look at every object, and at any tag, label, sticker, sign, or packaging attached to it or resting directly beside it. If you can see any text, number, price, brand, date, or ingredient list, you must transcribe it exactly as printed into that object's \"visible_attributes\". Never leave visible text unrecorded, and never attach one object's text to a different object. Put a price in a \"price\" key, a brand in a \"brand\" key, and the full transcription in a \"visible_text\" key.\n\nMost objects carry MORE THAN ONE block of text: a large brand or product name, and further smaller lines printed elsewhere on the same object. Transcribe all of them, not only the largest. Read the small print: dates, weights, volumes, counts, warnings, and any statement of what the object contains, wherever it sits on the object -- above the main label, below it, or off to one side. \"visible_text\" must contain every line you can read on that object, joined together in one string. Give a prominent secondary line its own key as well, for example a date line in an \"expiry_text\" key and a contents or ingredient line in an \"ingredient_text\" key. An object whose only transcribed text is its product name has been read incompletely.\n\n\"visible_attributes\" is a free-form dictionary describing that one object. Choose keys that fit that particular object, and use different keys for different kinds of object. Beyond any text you transcribed, record its visible colour and, where the image shows them, the materials and construction of its distinct parts. Possible keys include brand, label, visible_text, price, color, state, condition, material, handle_color, handle_material, head_material, blade, cap_state, package_state, ingredient_text, expiry_text. Whatever visible detail appears in the description must also appear as an attribute. Do not include a key whose value would be empty, unknown, or a filler phrase, and do not pad an entry with generic values such as \"round\" or \"medium\".\n\nRules:\n- List each distinct physical object separately, as its own entry.\n- Do not list the same physical object twice.\n- Do not list background, surfaces, walls, shadows, or reflections as objects.\n- Record only what is directly visible. Do not guess hidden or implied properties.\n- Omit any field you cannot support with visible evidence instead of inventing a value.\n- Do not answer any question or task.\n- Do not rank, compare, recommend, choose, or judge the objects.\n- Do not state what an object is used for, what can be done with it, or what it is suitable for.\n\nReturn ONLY valid JSON. Fill every entry as completely as the image allows, at the level of detail shown here:\n{\n  \"scene_summary\": \"short factual description of the scene\",\n  \"objects\": [\n    {\n      \"specific_type\": \"leather handbag\",\n      \"general_category\": \"bag\",\n      \"bbox_2d\": [x1, y1, x2, y2],\n      \"visible_attributes\": {\n        \"price\": \"$45.00\",\n        \"brand\": \"MILANO\",\n        \"visible_text\": \"MILANO $45.00\",\n        \"color\": \"tan\",\n        \"material\": \"leather\",\n        \"handle_color\": \"dark brown\"\n      },\n      \"description\": \"A tan leather handbag with dark brown handles and a MILANO label.\"\n    },\n    {\n      \"specific_type\": \"office chair\",\n      \"general_category\": \"chair\",\n      \"bbox_2d\": [x1, y1, x2, y2],\n      \"visible_attributes\": {\n        \"color\": \"black\",\n        \"material\": \"mesh back, padded fabric seat\",\n        \"base\": \"five-spoke chrome base on castors\"\n      },\n      \"description\": \"A black office chair with a mesh back and a chrome castor base.\"\n    }\n  ]\n}\n\nThose two entries show the required level of detail, not the contents of this image. Describe only the objects actually present in this image, with attribute keys chosen to fit them.\n\nDo not use markdown fences. Do not add commentary before or after the JSON.",
+    "parse_status": "recovered",
+    "object_count": 7,
+    "objects_with_bounding_box": 7,
+    "generated_tokens": 800,
+    "hit_token_limit": true,
+    "max_new_tokens": 800,
+    "model_input_size": [
+      840,
+      448
+    ],
+    "bounding_box_coordinate_space": "absolute pixels in the processed-image space given by 'processed_image_size' (origin top-left, [x1, y1, x2, y2]); 'bounding_box_normalized' holds the same box as 0-1 fractions of image width/height",
+    "min_pixels": 100352,
+    "max_pixels": 401408,
+    "max_image_side": 1280,
+    "peak_process_rss_gb": 0.849,
+    "peak_mps_driver_memory_gb": 16.593,
+    "warnings": [
+      "Model output was not valid JSON; recovered it block by block.",
+      "recovered 7 object block(s)",
+      "generation hit the token limit; the response is truncated and objects may be missing"
+    ]
+  }
+}

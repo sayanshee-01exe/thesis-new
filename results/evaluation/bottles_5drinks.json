@@ -1,0 +1,164 @@
+{
+  "image": "bottles_5drinks.png",
+  "parse_status": "ok",
+  "counts": {
+    "expected_objects": 5,
+    "detected_objects": 5,
+    "matched_objects": 5,
+    "missed_objects": 0,
+    "duplicate_detections": 0,
+    "optional_detections": 0,
+    "hallucinated_objects": 0
+  },
+  "identity": {
+    "checked": 5,
+    "correct": 5,
+    "accuracy": 1.0
+  },
+  "subtype": {
+    "checked": 5,
+    "correct": 5,
+    "accuracy": 1.0
+  },
+  "ocr": {
+    "checked": 5,
+    "correct": 5,
+    "accuracy": 1.0
+  },
+  "price": {
+    "checked": 5,
+    "correct": 4,
+    "accuracy": 0.8
+  },
+  "text_association": {
+    "errors": 0
+  },
+  "localization": {
+    "boxes_expected": 5,
+    "boxes_present": 5,
+    "boxes_correct": 5,
+    "iou_threshold": 0.5,
+    "mean_iou": 0.871,
+    "accuracy": 1.0
+  },
+  "performance": {
+    "inference_time_seconds": 120.83,
+    "total_inference_time_seconds": 120.83,
+    "generation_attempts": 1,
+    "generated_tokens": 735,
+    "hit_token_limit": false,
+    "peak_mps_driver_memory_gb": 16.593,
+    "peak_process_rss_gb": 0.847,
+    "device": "mps",
+    "dtype": "bfloat16"
+  },
+  "missed": [],
+  "duplicates": [],
+  "hallucinated": [],
+  "optional_detected": [],
+  "identity_errors": [],
+  "subtype_errors": [],
+  "ocr_errors": [],
+  "price_errors": [
+    "G3/O3: read price '$3.39', expected $2.39"
+  ],
+  "association_errors": [],
+  "localization_errors": [],
+  "per_object": [
+    {
+      "gt_id": "G1",
+      "gt_label": "bottle",
+      "matched": true,
+      "prediction_id": "O1",
+      "predicted_name": "bottle",
+      "predicted_specific_type": "Coca-Cola bottle",
+      "identity": "correct",
+      "subtype": "correct",
+      "text": [
+        {
+          "text": "Coca-Cola",
+          "status": "read"
+        }
+      ],
+      "price": "correct",
+      "iou": 0.947,
+      "localization": "correct"
+    },
+    {
+      "gt_id": "G2",
+      "gt_label": "bottle",
+      "matched": true,
+      "prediction_id": "O2",
+      "predicted_name": "bottle",
+      "predicted_specific_type": "Sprite bottle",
+      "identity": "correct",
+      "subtype": "correct",
+      "text": [
+        {
+          "text": "Sprite",
+          "status": "read"
+        }
+      ],
+      "price": "correct",
+      "iou": 0.711,
+      "localization": "correct"
+    },
+    {
+      "gt_id": "G3",
+      "gt_label": "bottle",
+      "matched": true,
+      "prediction_id": "O3",
+      "predicted_name": "bottle",
+      "predicted_specific_type": "Evian mineral water bottle",
+      "identity": "correct",
+      "subtype": "correct",
+      "text": [
+        {
+          "text": "Evian",
+          "status": "read"
+        }
+      ],
+      "price": "wrong ($3.39)",
+      "iou": 0.865,
+      "localization": "correct"
+    },
+    {
+      "gt_id": "G4",
+      "gt_label": "bottle",
+      "matched": true,
+      "prediction_id": "O4",
+      "predicted_name": "bottle",
+      "predicted_specific_type": "Fanta orange bottle",
+      "identity": "correct",
+      "subtype": "correct",
+      "text": [
+        {
+          "text": "Fanta",
+          "status": "read"
+        }
+      ],
+      "price": "correct",
+      "iou": 0.968,
+      "localization": "correct"
+    },
+    {
+      "gt_id": "G5",
+      "gt_label": "bottle",
+      "matched": true,
+      "prediction_id": "O5",
+      "predicted_name": "bottle",
+      "predicted_specific_type": "Empty glass bottle",
+      "identity": "correct",
+      "subtype": "correct",
+      "text": [
+        {
+          "text": "EMPTY BOTTLE",
+          "status": "read"
+        }
+      ],
+      "price": "correct",
+      "iou": 0.864,
+      "localization": "correct"
+    }
+  ]
+}

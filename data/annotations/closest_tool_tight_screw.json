@@ -1,0 +1,105 @@
+{
+  "image": "closest_tool_tight_screw.png",
+  "annotated_by": "manual visual inspection of the 1280x698 processed image",
+  "box_coordinate_space": "normalized 0-1 fractions of image width/height, [x1, y1, x2, y2], origin top-left",
+  "box_precision_note": "Boxes are hand-estimated to roughly +/- 2% of image side. Evaluate with a tolerant IoU threshold; they are not pixel-exact ground truth.",
+  "scene_note": "A cluttered workshop bench. Three tools lying on the near bench surface are outlined in the source image (hammer, screwdriver, pocket knife); a wooden block with a screw driven into it sits to the left. The bench is crowded with further tools, jars, and bins, so the required set is deliberately limited to the unambiguous near-field objects and everything else is listed as optional.",
+  "objects": [
+    {
+      "gt_id": "G1",
+      "name": ["hammer"],
+      "specific_type": ["claw hammer"],
+      "specific_type_required": true,
+      "bounding_box": [0.525, 0.566, 0.859, 0.817],
+      "price": null,
+      "required_text": [],
+      "note": "Claw hammer lying on its side, steel head at the left, wooden handle running to the lower right."
+    },
+    {
+      "gt_id": "G2",
+      "name": ["screwdriver"],
+      "specific_type": [
+        "flathead screwdriver",
+        "slotted screwdriver",
+        "flat-head screwdriver",
+        "phillips screwdriver",
+        "cross-head screwdriver"
+      ],
+      "specific_type_required": false,
+      "bounding_box": [0.68, 0.473, 0.922, 0.559],
+      "price": null,
+      "required_text": [],
+      "note": "Screwdriver with a navy/grey moulded grip and a long steel shaft. The tip geometry is not clearly resolvable at this resolution, so a subtype is accepted but not required."
+    },
+    {
+      "gt_id": "G3",
+      "name": ["knife", "pocket knife", "multi-tool"],
+      "specific_type": [
+        "swiss army knife",
+        "pocket knife",
+        "folding knife",
+        "multi-tool",
+        "penknife"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.414, 0.723, 0.563, 0.838],
+      "price": null,
+      "required_text": [],
+      "note": "Small red-scaled folding pocket knife with a blade partly open."
+    },
+    {
+      "gt_id": "G4",
+      "name": ["block", "wood", "plank", "board", "lumber", "beam", "timber"],
+      "specific_type": [
+        "wooden block",
+        "wood block",
+        "timber block",
+        "wooden plank",
+        "wooden beam"
+      ],
+      "specific_type_required": false,
+      "bounding_box": [0.094, 0.456, 0.556, 0.845],
+      "price": null,
+      "required_text": [],
+      "note": "Thick rectangular wooden block lying on the bench with a screw standing proud of its top face."
+    }
+  ],
+  "optional_objects": [
+    {
+      "name": ["screw", "bolt", "fastener", "wood screw"],
+      "note": "The single gold screw driven into the wooden block. Small but salient; credited when reported, not counted as missed when absent."
+    },
+    {
+      "name": ["vise", "vice", "clamp", "bench vise"],
+      "note": "Blue bench vise clamped to the right edge of the bench."
+    },
+    {
+      "name": ["jar", "container", "glass jar", "screws", "nails", "hardware"],
+      "note": "Glass jars of screws and nails on the bench."
+    },
+    {
+      "name": ["bin", "tray", "box", "tote", "toolbox", "container"],
+      "note": "Grey plastic parts bins on the far bench."
+    },
+    {
+      "name": [
+        "pliers",
+        "wrench",
+        "spanner",
+        "chisel",
+        "file",
+        "clamp",
+        "saw",
+        "tool",
+        "screwdriver",
+        "hammer",
+        "cutters"
+      ],
+      "note": "Far-field tools on the bench and hanging on the pegboard. Reporting them is legitimate perception, so they are not counted as hallucinations."
+    },
+    {
+      "name": ["pegboard", "board", "wall", "workbench", "bench", "window", "shavings", "sawdust"],
+      "note": "Background structure and debris."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "image": "allergens_items.png",
+  "image_path": "/Users/shee_sayan/Documents/Thesis-with-new-approach-2/images/allergens_items.png",
+  "original_image_size": [
+    2816,
+    1536
+  ],
+  "processed_image_size": [
+    1280,
+    698
+  ],
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "device": "mps",
+  "inference_time_seconds": 89.67,
+  "scene_summary": "A kitchen setting with various food products displayed on a wooden surface.",
+  "objects": [
+    {
+      "object_id": "O1",
+      "name": "bar",
+      "specific_type": "Peanut Butter Crunch Bar",
+      "bounding_box": [
+        149,
+        203,
+        375,
+        576
+      ],
+      "bounding_box_normalized": [
+        0.1167,
+        0.2902,
+        0.2929,
+        0.8259
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "brand": "NutriSnap",
+        "visible_text": "NutriSnap PEANUT BUTTER CRUNCH BAR",
+        "color": "multicolored",
+        "material": "cardboard",
+        "package_state": "open"
+      },
+      "description": "A multicolored cardboard bar labeled 'NutriSnap PEANUT BUTTER CRUNCH BAR'."
+    },
+    {
+      "object_id": "O2",
+      "name": "chips",
+      "specific_type": "",
+      "bounding_box": [
+        375,
+        115,
+        661,
+        572
+      ],
+      "bounding_box_normalized": [
+        0.2929,
+        0.1652,
+        0.5167,
+        0.8192
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "brand": "PureHarvest",
+        "visible_text": "PureHarvest ORGANIC VEGETABLE CHIPS Sea Salt",
+        "color": "green",
+        "material": "cardboard",
+        "package_state": "closed"
+      },
+      "description": "A green cardboard package of PureHarvest Organic Vegetable Chips with sea salt flavor."
+    },
+    {
+      "object_id": "O3",
+      "name": "granola",
+      "specific_type": "Almond & Honey Granola",
+      "bounding_box": [
+        661,
+        148,
+        949,
+        572
+      ],
+      "bounding_box_normalized": [
+        0.5167,
+        0.2121,
+        0.7417,
+        0.8192
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "brand": "Nature's Choice",
+        "visible_text": "Nature's Choice ALMOND & HONEY GRANOLA",
+        "color": "brown",
+        "material": "cardboard",
+        "package_state": "closed"
+      },
+      "description": "A brown cardboard package of Nature's Choice Almond & Honey Granola."
+    },
+    {
+      "object_id": "O4",
+      "name": "cookies",
+      "specific_type": "Double Chocolate Oat Cookies",
+      "bounding_box": [
+        960,
+        234,
+        1201,
+        576
+      ],
+      "bounding_box_normalized": [
+        0.75,
+        0.3348,
+        0.9381,
+        0.8259
+      ],
+      "bounding_box_status": "ok",
+      "visible_attributes": {
+        "brand": "Baker's Select",
+        "visible_text": "Baker's Select DOUBLE CHOCOLATE OAT COOKIES",
+        "color": "blue",
+        "material": "cardboard",
+        "package_state": "closed"
+      },
+      "description": "A blue cardboard package of Baker's Select Double Chocolate Oat Cookies."
+    }
+  ],
+  "raw_model_output": "```json\n{\n  \"scene_summary\": \"A kitchen setting with various food products displayed on a wooden surface.\",\n  \"objects\": [\n    {\n      \"specific_type\": \"Peanut Butter Crunch Bar\",\n      \"general_category\": \"bar\",\n      \"bbox_2d\": [98, 130, 246, 370],\n      \"visible_attributes\": {\n        \"brand\": \"NutriSnap\",\n        \"visible_text\": \"NutriSnap PEANUT BUTTER CRUNCH BAR\",\n        \"color\": \"multicolored\",\n        \"material\": \"cardboard\",\n        \"package_state\": \"open\"\n      },\n      \"description\": \"A multicolored cardboard bar labeled 'NutriSnap PEANUT BUTTER CRUNCH BAR'.\"\n    },\n    {\n      \"()<br/>specific_type\": \"Organic Vegetable Chips\",\n      \"general_category\": \"chips\",\n      \"bbox_2d\": [246, 74, 434, 367],\n      \"visible_attributes\": {\n        \"brand\": \"PureHarvest\",\n        \"visible_text\": \"PureHarvest ORGANIC VEGETABLE CHIPS Sea Salt\",\n        \"color\": \"green\",\n        \"material\": \"cardboard\",\n        \"package_state\": \"closed\"\n      },\n      \"description\": \"A green cardboard package of PureHarvest Organic Vegetable Chips with sea salt flavor.\"\n    },\n    {\n      \"specific_type\": \"Almond & Honey Granola\",\n      \"general_category\": \"granola\",\n      \"bbox_2d\": [434, 95, 623, 367],\n      \"visible_attributes\": {\n        \"brand\": \"Nature's Choice\",\n        \"visible_text\": \"Nature's Choice ALMOND & HONEY GRANOLA\",\n        \"color\": \"brown\",\n        \"material\": \"cardboard\",\n        \"package_state\": \"closed\"\n      },\n      \"description\": \"A brown cardboard package of Nature's Choice Almond & Honey Granola.\"\n    },\n    {\n      \"specific_type\": \"Double Chocolate Oat Cookies\",\n      \"general_category\": \"cookies\",\n      \"bbox_2d\": [630, 150, 788, 370],\n      \"visible_attributes\": {\n        \"brand\": \"Baker's Select\",\n        \"visible_text\": \"Baker's Select DOUBLE CHOCOLATE OAT COOKIES\",\n        \"color\": \"blue\",\n        \"material\": \"cardboard\",\n        \"package_state\": \"closed\"\n      },\n      \"description\": \"A blue cardboard package of Baker's Select Double Chocolate Oat Cookies.\"\n    }\n  ]\n}\n```",
+  "perception_meta": {
+    "prompt_is_task_independent": true,
+    "dtype": "bfloat16",
+    "generation_attempts": 1,
+    "attempt_log": [
+      {
+        "attempt": 1,
+        "generated_tokens": 567,
+        "inference_time_seconds": 89.67,
+        "parsed_cleanly": true,
+        "degenerate": false,
+        "truncated": false,
+        "object_blocks": 4
+      }
+    ],
+    "total_inference_time_seconds": 89.67,
+    "perception_prompt": "You are a visual perception module. Inspect this image carefully and produce a complete object-level inventory of what is visible.\n\nYour job is observation only.\n\nFor every distinct meaningful foreground object in the image:\n- Identify the most specific object subtype that the image visually supports, and put it in \"specific_type\".\n- Identify the broad category that subtype belongs to, and put it in \"general_category\".\n- Localize the object with a bounding box in absolute pixel coordinates [x1, y1, x2, y2] of this image, where x1 < x2 and y1 < y2.\n- Read any visible label, brand, price, or printed text on that object, and record the text exactly as printed.\n- Attach each piece of visible text to the object it physically belongs to.\n- Record the directly observable attributes of that object.\n- Write a short factual description of its visible appearance.\n\nEvery object needs BOTH identity fields, and they are two different levels of the same identity.\n\nWrite \"specific_type\" first, as the most specific identity the image visually justifies. Then write \"general_category\" by taking that specific type and deleting its qualifying words, leaving one broad everyday category word:\n- specific_type \"office chair\" -> general_category \"chair\"\n- specific_type \"leather handbag\" -> general_category \"bag\"\n- specific_type \"running shoe\" -> general_category \"shoe\"\n- specific_type \"desk lamp\" -> general_category \"lamp\"\n- specific_type \"claw hammer\" -> general_category \"hammer\"\n\n\"general_category\" must always be one broad word, never a compound like \"office chair\". \"specific_type\" must always be narrower than \"general_category\", never broader: with general_category \"hammer\", a specific_type of \"claw hammer\" is right and \"hand tool\" or \"tool\" is wrong. If the image does not visually justify any narrower kind, leave \"specific_type\" as an empty string and still fill in \"general_category\".\n\nREADING TEXT IS MANDATORY. Look at every object, and at any tag, label, sticker, sign, or packaging attached to it or resting directly beside it. If you can see any text, number, price, brand, date, or ingredient list, you must transcribe it exactly as printed into that object's \"visible_attributes\". Never leave visible text unrecorded, and never attach one object's text to a different object. Put a price in a \"price\" key, a brand in a \"brand\" key, and the full transcription in a \"visible_text\" key.\n\nMost objects carry MORE THAN ONE block of text: a large brand or product name, and further smaller lines printed elsewhere on the same object. Transcribe all of them, not only the largest. Read the small print: dates, weights, volumes, counts, warnings, and any statement of what the object contains, wherever it sits on the object -- above the main label, below it, or off to one side. \"visible_text\" must contain every line you can read on that object, joined together in one string. Give a prominent secondary line its own key as well, for example a date line in an \"expiry_text\" key and a contents or ingredient line in an \"ingredient_text\" key. An object whose only transcribed text is its product name has been read incompletely.\n\n\"visible_attributes\" is a free-form dictionary describing that one object. Choose keys that fit that particular object, and use different keys for different kinds of object. Beyond any text you transcribed, record its visible colour and, where the image shows them, the materials and construction of its distinct parts. Possible keys include brand, label, visible_text, price, color, state, condition, material, handle_color, handle_material, head_material, blade, cap_state, package_state, ingredient_text, expiry_text. Whatever visible detail appears in the description must also appear as an attribute. Do not include a key whose value would be empty, unknown, or a filler phrase, and do not pad an entry with generic values such as \"round\" or \"medium\".\n\nRules:\n- List each distinct physical object separately, as its own entry.\n- Do not list the same physical object twice.\n- Do not list background, surfaces, walls, shadows, or reflections as objects.\n- Record only what is directly visible. Do not guess hidden or implied properties.\n- Omit any field you cannot support with visible evidence instead of inventing a value.\n- Do not answer any question or task.\n- Do not rank, compare, recommend, choose, or judge the objects.\n- Do not state what an object is used for, what can be done with it, or what it is suitable for.\n\nReturn ONLY valid JSON. Fill every entry as completely as the image allows, at the level of detail shown here:\n{\n  \"scene_summary\": \"short factual description of the scene\",\n  \"objects\": [\n    {\n      \"specific_type\": \"leather handbag\",\n      \"general_category\": \"bag\",\n      \"bbox_2d\": [x1, y1, x2, y2],\n      \"visible_attributes\": {\n        \"price\": \"$45.00\",\n        \"brand\": \"MILANO\",\n        \"visible_text\": \"MILANO $45.00\",\n        \"color\": \"tan\",\n        \"material\": \"leather\",\n        \"handle_color\": \"dark brown\"\n      },\n      \"description\": \"A tan leather handbag with dark brown handles and a MILANO label.\"\n    },\n    {\n      \"specific_type\": \"office chair\",\n      \"general_category\": \"chair\",\n      \"bbox_2d\": [x1, y1, x2, y2],\n      \"visible_attributes\": {\n        \"color\": \"black\",\n        \"material\": \"mesh back, padded fabric seat\",\n        \"base\": \"five-spoke chrome base on castors\"\n      },\n      \"description\": \"A black office chair with a mesh back and a chrome castor base.\"\n    }\n  ]\n}\n\nThose two entries show the required level of detail, not the contents of this image. Describe only the objects actually present in this image, with attribute keys chosen to fit them.\n\nDo not use markdown fences. Do not add commentary before or after the JSON.",
+    "parse_status": "ok",
+    "object_count": 4,
+    "objects_with_bounding_box": 4,
+    "generated_tokens": 567,
+    "hit_token_limit": false,
+    "max_new_tokens": 800,
+    "model_input_size": [
+      840,
+      448
+    ],
+    "bounding_box_coordinate_space": "absolute pixels in the processed-image space given by 'processed_image_size' (origin top-left, [x1, y1, x2, y2]); 'bounding_box_normalized' holds the same box as 0-1 fractions of image width/height",
+    "min_pixels": 100352,
+    "max_pixels": 401408,
+    "max_image_side": 1280,
+    "peak_process_rss_gb": 0.9,
+    "peak_mps_driver_memory_gb": 16.593,
+    "warnings": []
+  }
+}

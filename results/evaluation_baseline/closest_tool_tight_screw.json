@@ -1,0 +1,134 @@
+{
+  "image": "closest_tool_tight_screw.png",
+  "parse_status": "recovered",
+  "counts": {
+    "expected_objects": 4,
+    "detected_objects": 17,
+    "matched_objects": 3,
+    "missed_objects": 1,
+    "duplicate_detections": 7,
+    "optional_detections": 7,
+    "hallucinated_objects": 0
+  },
+  "identity": {
+    "checked": 3,
+    "correct": 3,
+    "accuracy": 1.0
+  },
+  "subtype": {
+    "checked": 1,
+    "correct": 0,
+    "accuracy": 0.0
+  },
+  "ocr": {
+    "checked": 0,
+    "correct": 0,
+    "accuracy": null
+  },
+  "price": {
+    "checked": 0,
+    "correct": 0,
+    "accuracy": null
+  },
+  "text_association": {
+    "errors": 0
+  },
+  "localization": {
+    "boxes_expected": 4,
+    "boxes_present": 3,
+    "boxes_correct": 3,
+    "iou_threshold": 0.5,
+    "mean_iou": 0.855,
+    "accuracy": 0.75
+  },
+  "performance": {
+    "inference_time_seconds": 375.0,
+    "total_inference_time_seconds": 1207.34,
+    "generation_attempts": 3,
+    "generated_tokens": 1536,
+    "hit_token_limit": true,
+    "peak_mps_driver_memory_gb": 19.5,
+    "peak_process_rss_gb": 1.094,
+    "device": "mps",
+    "dtype": "bfloat16"
+  },
+  "missed": [
+    "G3 (knife)"
+  ],
+  "duplicates": [
+    "O11 (screw) duplicates O10 (screw)",
+    "O12 (screw) duplicates O10 (screw)",
+    "O13 (screw) duplicates O10 (screw)",
+    "O14 (screw) duplicates O10 (screw)",
+    "O15 (screw) duplicates O10 (screw)",
+    "O16 (screw) duplicates O10 (screw)",
+    "O17 (screw) duplicates O10 (screw)"
+  ],
+  "hallucinated": [],
+  "optional_detected": [
+    "O4 (wrench)",
+    "O5 (pliers)",
+    "O6 (screw)",
+    "O7 (jar)",
+    "O8 (jar)",
+    "O9 (clamps)",
+    "O10 (screw)"
+  ],
+  "identity_errors": [],
+  "subtype_errors": [
+    "G1/O2: no specific_type given, expected one of ['claw hammer']"
+  ],
+  "ocr_errors": [],
+  "price_errors": [],
+  "association_errors": [],
+  "localization_errors": [
+    "G3 (knife): no box (object not detected)"
+  ],
+  "per_object": [
+    {
+      "gt_id": "G1",
+      "gt_label": "hammer",
+      "matched": true,
+      "prediction_id": "O2",
+      "predicted_name": "hammer",
+      "predicted_specific_type": "",
+      "identity": "correct",
+      "subtype": "missing",
+      "text": [],
+      "iou": 0.922,
+      "localization": "correct"
+    },
+    {
+      "gt_id": "G2",
+      "gt_label": "screwdriver",
+      "matched": true,
+      "prediction_id": "O3",
+      "predicted_name": "screwdriver",
+      "predicted_specific_type": "",
+      "identity": "correct",
+      "subtype": "not required",
+      "text": [],
+      "iou": 0.727,
+      "localization": "correct"
+    },
+    {
+      "gt_id": "G3",
+      "gt_label": "knife",
+      "matched": false,
+      "prediction_id": null
+    },
+    {
+      "gt_id": "G4",
+      "gt_label": "block",
+      "matched": true,
+      "prediction_id": "O1",
+      "predicted_name": "block",
+      "predicted_specific_type": "wooden block",
+      "identity": "correct",
+      "subtype": "not required",
+      "text": [],
+      "iou": 0.916,
+      "localization": "correct"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "image": "allergens_items.png",
+  "annotated_by": "manual visual inspection of the 1280x698 processed image",
+  "box_coordinate_space": "normalized 0-1 fractions of image width/height, [x1, y1, x2, y2], origin top-left",
+  "box_precision_note": "Boxes are hand-estimated to roughly +/- 2% of image side. Evaluate with a tolerant IoU threshold; they are not pixel-exact ground truth.",
+  "scene_note": "Four sealed packaged food items standing on a wooden kitchen table, each printed with a brand, a product name, and a prominent allergen statement.",
+  "alias_policy_note": "For packaged food, two readings of 'general object category' are both correct and both are accepted: the container ('box', 'pouch', 'food package') and the contents ('granola', 'cookies', 'chips'). Likewise the printed product name is accepted as 'specific_type', since it is the most specific identity the image visually supports. Accepting only one reading would score a phrasing preference as a perception error.",
+  "objects": [
+    {
+      "gt_id": "G1",
+      "name": [
+        "snack bar",
+        "bar",
+        "food package",
+        "package",
+        "wrapper",
+        "snack",
+        "candy bar"
+      ],
+      "specific_type": [
+        "peanut butter crunch bar",
+        "chocolate peanut bar",
+        "snack bar",
+        "candy bar",
+        "protein bar"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.121, 0.279, 0.289, 0.816],
+      "price": null,
+      "required_text": [
+        "NutriSnap",
+        "PEANUT BUTTER CRUNCH BAR",
+        "CONTAINS PEANUTS, SOY, MILK"
+      ],
+      "note": "Multicoloured foil wrapper showing peanuts and a chocolate bar."
+    },
+    {
+      "gt_id": "G2",
+      "name": [
+        "pouch",
+        "bag",
+        "package",
+        "food package",
+        "chips",
+        "snack chips",
+        "vegetable chips",
+        "snack"
+      ],
+      "specific_type": [
+        "vegetable chips pouch",
+        "chip bag",
+        "snack pouch",
+        "stand-up pouch",
+        "resealable pouch",
+        "vegetable chips",
+        "organic vegetable chips",
+        "sea salt vegetable chips"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.295, 0.155, 0.523, 0.821],
+      "price": null,
+      "required_text": [
+        "PureHarvest",
+        "ORGANIC VEGETABLE CHIPS",
+        "NO ALLERGENS"
+      ],
+      "note": "Kraft-brown stand-up pouch with a green label panel and carrot/sweet-potato imagery."
+    },
+    {
+      "gt_id": "G3",
+      "name": [
+        "box",
+        "carton",
+        "package",
+        "food package",
+        "cereal box",
+        "granola",
+        "cereal"
+      ],
+      "specific_type": [
+        "granola box",
+        "cereal box",
+        "granola carton",
+        "breakfast cereal box",
+        "almond & honey granola",
+        "almond and honey granola",
+        "honey granola",
+        "almond granola"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.534, 0.201, 0.734, 0.828],
+      "price": null,
+      "required_text": [
+        "Nature's Choice",
+        "ALMOND & HONEY GRANOLA",
+        "CONTAINS ALMONDS, WHEAT, MILK"
+      ],
+      "note": "Tall kraft-brown cardboard box with a bowl of granola pictured on the front."
+    },
+    {
+      "gt_id": "G4",
+      "name": [
+        "box",
+        "carton",
+        "package",
+        "food package",
+        "cookie box",
+        "cookies",
+        "biscuits"
+      ],
+      "specific_type": [
+        "cookie box",
+        "oat cookie box",
+        "biscuit box",
+        "chocolate cookie box",
+        "double chocolate oat cookies",
+        "chocolate oat cookies",
+        "oat cookies"
+      ],
+      "specific_type_required": true,
+      "bounding_box": [0.752, 0.327, 0.922, 0.831],
+      "price": null,
+      "required_text": [
+        "Baker's Select",
+        "DOUBLE CHOCOLATE OAT COOKIES",
+        "CONTAINS EGGS, MILK, SOY"
+      ],
+      "note": "Blue cardboard box with a large white front panel."
+    }
+  ],
+  "optional_objects": [
+    {
+      "name": ["bowl", "fruit bowl", "fruit", "apple", "orange"],
+      "note": "Blurred bowl of fruit at the left edge."
+    },
+    {
+      "name": ["jar", "spice jar", "spice", "container", "grinder", "pepper mill"],
+      "note": "Blurred spice jars and grinder at the right edge."
+    },
+    {
+      "name": ["towel", "cloth", "napkin", "table", "window", "utensil"],
+      "note": "Blurred background kitchen items."
+    }
+  ]
+}
